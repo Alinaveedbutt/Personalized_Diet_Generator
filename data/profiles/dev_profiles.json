@@ -1,0 +1,598 @@
+[
+  {
+    "profile_id": "DEV_000",
+    "age": 39,
+    "sex": "male",
+    "weight_kg": 82.1,
+    "height_cm": 176.1,
+    "activity_level": "sedentary",
+    "goal": "lose",
+    "allergies": [],
+    "diet_type": "gluten_free",
+    "disliked_foods": [],
+    "preferred_cuisines": [
+      "Japanese",
+      "French"
+    ],
+    "liked_foods": [
+      "cheese",
+      "rice"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_001",
+    "age": 58,
+    "sex": "male",
+    "weight_kg": 71.5,
+    "height_cm": 164.3,
+    "activity_level": "sedentary",
+    "goal": "maintain",
+    "allergies": [],
+    "diet_type": "omnivore",
+    "disliked_foods": [],
+    "preferred_cuisines": [
+      "Mexican",
+      "Pakistani"
+    ],
+    "liked_foods": [
+      "salmon"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_002",
+    "age": 41,
+    "sex": "female",
+    "weight_kg": 88.0,
+    "height_cm": 172.5,
+    "activity_level": "very_active",
+    "goal": "gain",
+    "allergies": [
+      "dairy"
+    ],
+    "diet_type": "omnivore",
+    "disliked_foods": [
+      "anchovy"
+    ],
+    "preferred_cuisines": [
+      "French"
+    ],
+    "liked_foods": [],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_003",
+    "age": 20,
+    "sex": "female",
+    "weight_kg": 62.8,
+    "height_cm": 173.7,
+    "activity_level": "active",
+    "goal": "maintain",
+    "allergies": [],
+    "diet_type": "omnivore",
+    "disliked_foods": [
+      "liver"
+    ],
+    "preferred_cuisines": [],
+    "liked_foods": [
+      "cheese"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_004",
+    "age": 52,
+    "sex": "female",
+    "weight_kg": 64.8,
+    "height_cm": 157.2,
+    "activity_level": "active",
+    "goal": "gain",
+    "allergies": [
+      "shellfish"
+    ],
+    "diet_type": "halal",
+    "disliked_foods": [],
+    "preferred_cuisines": [],
+    "liked_foods": [
+      "rice",
+      "spinach"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_005",
+    "age": 49,
+    "sex": "female",
+    "weight_kg": 83.4,
+    "height_cm": 154.0,
+    "activity_level": "sedentary",
+    "goal": "gain",
+    "allergies": [],
+    "diet_type": "vegetarian",
+    "disliked_foods": [
+      "celery"
+    ],
+    "preferred_cuisines": [
+      "Japanese"
+    ],
+    "liked_foods": [
+      "salmon"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_006",
+    "age": 44,
+    "sex": "female",
+    "weight_kg": 59.8,
+    "height_cm": 162.1,
+    "activity_level": "moderate",
+    "goal": "lose",
+    "allergies": [],
+    "diet_type": "omnivore",
+    "disliked_foods": [
+      "liver"
+    ],
+    "preferred_cuisines": [
+      "French",
+      "Mexican"
+    ],
+    "liked_foods": [],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_007",
+    "age": 63,
+    "sex": "female",
+    "weight_kg": 68.5,
+    "height_cm": 163.6,
+    "activity_level": "active",
+    "goal": "maintain",
+    "allergies": [],
+    "diet_type": "halal",
+    "disliked_foods": [],
+    "preferred_cuisines": [
+      "French"
+    ],
+    "liked_foods": [],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_008",
+    "age": 63,
+    "sex": "female",
+    "weight_kg": 86.5,
+    "height_cm": 170.1,
+    "activity_level": "moderate",
+    "goal": "maintain",
+    "allergies": [
+      "soy"
+    ],
+    "diet_type": "vegan",
+    "disliked_foods": [
+      "liver"
+    ],
+    "preferred_cuisines": [],
+    "liked_foods": [
+      "salmon",
+      "pasta"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_009",
+    "age": 25,
+    "sex": "female",
+    "weight_kg": 82.3,
+    "height_cm": 155.4,
+    "activity_level": "light",
+    "goal": "maintain",
+    "allergies": [
+      "soy"
+    ],
+    "diet_type": "gluten_free",
+    "disliked_foods": [
+      "celery"
+    ],
+    "preferred_cuisines": [],
+    "liked_foods": [
+      "pasta",
+      "rice"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_010",
+    "age": 58,
+    "sex": "male",
+    "weight_kg": 83.7,
+    "height_cm": 163.3,
+    "activity_level": "moderate",
+    "goal": "gain",
+    "allergies": [],
+    "diet_type": "vegetarian",
+    "disliked_foods": [],
+    "preferred_cuisines": [
+      "Mediterranean"
+    ],
+    "liked_foods": [
+      "cheese",
+      "spinach"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_011",
+    "age": 53,
+    "sex": "male",
+    "weight_kg": 85.6,
+    "height_cm": 168.2,
+    "activity_level": "very_active",
+    "goal": "gain",
+    "allergies": [
+      "egg"
+    ],
+    "diet_type": "halal",
+    "disliked_foods": [],
+    "preferred_cuisines": [],
+    "liked_foods": [
+      "salmon",
+      "cheese"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_012",
+    "age": 43,
+    "sex": "female",
+    "weight_kg": 68.8,
+    "height_cm": 172.6,
+    "activity_level": "light",
+    "goal": "maintain",
+    "allergies": [
+      "nuts"
+    ],
+    "diet_type": "omnivore",
+    "disliked_foods": [],
+    "preferred_cuisines": [
+      "Mexican"
+    ],
+    "liked_foods": [],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_013",
+    "age": 51,
+    "sex": "male",
+    "weight_kg": 90.1,
+    "height_cm": 175.3,
+    "activity_level": "active",
+    "goal": "maintain",
+    "allergies": [],
+    "diet_type": "gluten_free",
+    "disliked_foods": [],
+    "preferred_cuisines": [
+      "Mediterranean",
+      "American"
+    ],
+    "liked_foods": [],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_014",
+    "age": 46,
+    "sex": "male",
+    "weight_kg": 79.6,
+    "height_cm": 179.5,
+    "activity_level": "light",
+    "goal": "gain",
+    "allergies": [],
+    "diet_type": "vegetarian",
+    "disliked_foods": [],
+    "preferred_cuisines": [],
+    "liked_foods": [
+      "tomato",
+      "chicken"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_015",
+    "age": 47,
+    "sex": "male",
+    "weight_kg": 88.1,
+    "height_cm": 186.3,
+    "activity_level": "active",
+    "goal": "gain",
+    "allergies": [],
+    "diet_type": "vegetarian",
+    "disliked_foods": [
+      "olive"
+    ],
+    "preferred_cuisines": [
+      "American",
+      "Mediterranean"
+    ],
+    "liked_foods": [
+      "tomato",
+      "pasta"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_016",
+    "age": 46,
+    "sex": "female",
+    "weight_kg": 82.7,
+    "height_cm": 164.9,
+    "activity_level": "active",
+    "goal": "maintain",
+    "allergies": [
+      "soy"
+    ],
+    "diet_type": "omnivore",
+    "disliked_foods": [],
+    "preferred_cuisines": [
+      "Indian"
+    ],
+    "liked_foods": [
+      "tomato"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_017",
+    "age": 52,
+    "sex": "female",
+    "weight_kg": 52.8,
+    "height_cm": 163.5,
+    "activity_level": "very_active",
+    "goal": "maintain",
+    "allergies": [],
+    "diet_type": "gluten_free",
+    "disliked_foods": [],
+    "preferred_cuisines": [],
+    "liked_foods": [],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_018",
+    "age": 60,
+    "sex": "female",
+    "weight_kg": 69.8,
+    "height_cm": 159.3,
+    "activity_level": "light",
+    "goal": "lose",
+    "allergies": [
+      "dairy"
+    ],
+    "diet_type": "halal",
+    "disliked_foods": [
+      "celery"
+    ],
+    "preferred_cuisines": [
+      "Pakistani",
+      "Italian"
+    ],
+    "liked_foods": [
+      "salmon",
+      "cheese"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_019",
+    "age": 55,
+    "sex": "male",
+    "weight_kg": 70.6,
+    "height_cm": 170.3,
+    "activity_level": "very_active",
+    "goal": "lose",
+    "allergies": [
+      "soy"
+    ],
+    "diet_type": "omnivore",
+    "disliked_foods": [],
+    "preferred_cuisines": [],
+    "liked_foods": [
+      "chicken",
+      "lentils"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_020",
+    "age": 65,
+    "sex": "female",
+    "weight_kg": 73.8,
+    "height_cm": 172.5,
+    "activity_level": "sedentary",
+    "goal": "gain",
+    "allergies": [],
+    "diet_type": "omnivore",
+    "disliked_foods": [],
+    "preferred_cuisines": [
+      "Mexican"
+    ],
+    "liked_foods": [],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_021",
+    "age": 35,
+    "sex": "female",
+    "weight_kg": 64.5,
+    "height_cm": 151.8,
+    "activity_level": "moderate",
+    "goal": "maintain",
+    "allergies": [
+      "shellfish"
+    ],
+    "diet_type": "vegan",
+    "disliked_foods": [],
+    "preferred_cuisines": [
+      "Italian"
+    ],
+    "liked_foods": [],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_022",
+    "age": 39,
+    "sex": "female",
+    "weight_kg": 72.3,
+    "height_cm": 171.8,
+    "activity_level": "very_active",
+    "goal": "lose",
+    "allergies": [
+      "shellfish"
+    ],
+    "diet_type": "vegan",
+    "disliked_foods": [
+      "liver"
+    ],
+    "preferred_cuisines": [
+      "Italian"
+    ],
+    "liked_foods": [
+      "spinach",
+      "lentils"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_023",
+    "age": 43,
+    "sex": "female",
+    "weight_kg": 80.7,
+    "height_cm": 158.2,
+    "activity_level": "sedentary",
+    "goal": "gain",
+    "allergies": [],
+    "diet_type": "vegetarian",
+    "disliked_foods": [],
+    "preferred_cuisines": [
+      "Mexican",
+      "Indian"
+    ],
+    "liked_foods": [
+      "rice",
+      "tomato"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_024",
+    "age": 39,
+    "sex": "female",
+    "weight_kg": 48.8,
+    "height_cm": 166.4,
+    "activity_level": "moderate",
+    "goal": "lose",
+    "allergies": [],
+    "diet_type": "halal",
+    "disliked_foods": [],
+    "preferred_cuisines": [],
+    "liked_foods": [
+      "rice",
+      "chicken"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_025",
+    "age": 27,
+    "sex": "male",
+    "weight_kg": 86.1,
+    "height_cm": 176.6,
+    "activity_level": "moderate",
+    "goal": "lose",
+    "allergies": [
+      "soy"
+    ],
+    "diet_type": "halal",
+    "disliked_foods": [],
+    "preferred_cuisines": [
+      "Pakistani"
+    ],
+    "liked_foods": [
+      "pasta"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_026",
+    "age": 30,
+    "sex": "male",
+    "weight_kg": 89.1,
+    "height_cm": 177.2,
+    "activity_level": "very_active",
+    "goal": "gain",
+    "allergies": [],
+    "diet_type": "halal",
+    "disliked_foods": [],
+    "preferred_cuisines": [],
+    "liked_foods": [],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_027",
+    "age": 36,
+    "sex": "male",
+    "weight_kg": 77.6,
+    "height_cm": 177.2,
+    "activity_level": "moderate",
+    "goal": "lose",
+    "allergies": [],
+    "diet_type": "vegan",
+    "disliked_foods": [],
+    "preferred_cuisines": [
+      "British",
+      "Japanese"
+    ],
+    "liked_foods": [
+      "spinach"
+    ],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_028",
+    "age": 22,
+    "sex": "female",
+    "weight_kg": 48.5,
+    "height_cm": 168.4,
+    "activity_level": "light",
+    "goal": "maintain",
+    "allergies": [
+      "dairy"
+    ],
+    "diet_type": "omnivore",
+    "disliked_foods": [],
+    "preferred_cuisines": [
+      "Chinese",
+      "Mexican"
+    ],
+    "liked_foods": [],
+    "is_stress": false
+  },
+  {
+    "profile_id": "DEV_029",
+    "age": 40,
+    "sex": "female",
+    "weight_kg": 63.0,
+    "height_cm": 174.1,
+    "activity_level": "active",
+    "goal": "gain",
+    "allergies": [],
+    "diet_type": "halal",
+    "disliked_foods": [
+      "celery"
+    ],
+    "preferred_cuisines": [
+      "Pakistani"
+    ],
+    "liked_foods": [],
+    "is_stress": false
+  }
+]

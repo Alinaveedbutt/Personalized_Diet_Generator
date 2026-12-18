@@ -1,0 +1,25 @@
+{
+  "raw_themealdb_count": 790,
+  "supplemental_count": 294,
+  "total_input_recipes": 1084,
+  "total_non_negligible_ingredients": 8050,
+  "matched_ingredients": 7057,
+  "dropped_low_match_coverage": 64,
+  "dropped_implausible_calories": 86,
+  "dropped_energy_inconsistency": 0,
+  "kept_recipes": 934,
+  "retention_rate_pct": 86.2,
+  "ingredient_match_rate_pct": 87.7,
+  "diet_counts": {
+    "omnivore": 934,
+    "halal": 749,
+    "vegetarian": 435,
+    "vegan": 130,
+    "gluten_free": 416
+  },
+  "meal_type_counts": {
+    "breakfast": 149,
+    "breakfast_suitable": 187,
+    "main": 785
+  }
+}

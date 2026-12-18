@@ -1,0 +1,529 @@
+profile_id,group,diet_type,calorie_target,solver,hard_ok,strict_10_ok,relaxed_band_pct,objective_score,calorie_dev_pct,max_daily_cal_dev_pct,protein_dev_g,carbs_dev_g,fat_dev_g,protein_met_pct,distinct_recipes,distinct_cuisines,main_ing_repeats,avg_prep_time_min,runtime_sec,nodes_explored,solver_status
+TEST_000,regular,vegetarian,2052.0,Random,True,True,0.1,3.4208,1.42,2.32,53.44,8.57,26.26,0.0,20,11,11,34.5,0.0046,0,RANDOM
+TEST_000,regular,vegetarian,2052.0,Greedy,True,True,0.1,4.1412,2.14,5.55,18.4,58.56,29.33,28.6,16,10,11,30.3,0.1067,0,GREEDY
+TEST_000,regular,vegetarian,2052.0,Solver A (Backtracking CSP),True,True,0.1,4.1412,2.14,5.55,18.4,58.56,29.33,28.6,16,10,11,30.3,0.782,672,TIME_LIMIT
+TEST_000,regular,vegetarian,2052.0,Solver B (OR-Tools CP-SAT),True,True,0.1,4.1111,1.89,3.77,20.51,49.27,29.31,14.3,17,11,11,30.2,2.3424,0,FEASIBLE
+TEST_001,regular,omnivore,1698.2,Random,True,True,0.1,4.0562,0.67,1.38,37.78,50.69,24.69,28.6,21,16,5,34.0,0.0069,0,RANDOM
+TEST_001,regular,omnivore,1698.2,Greedy,True,True,0.1,5.2989,0.97,3.34,29.99,71.88,20.54,100.0,21,14,4,29.3,0.2836,0,GREEDY
+TEST_001,regular,omnivore,1698.2,Solver A (Backtracking CSP),True,True,0.1,5.2989,0.97,3.34,29.99,71.88,20.54,100.0,21,14,4,29.3,0.7944,96,TIME_LIMIT
+TEST_001,regular,omnivore,1698.2,Solver B (OR-Tools CP-SAT),True,True,0.1,5.2989,0.97,3.34,29.99,71.88,20.54,100.0,21,14,4,29.3,2.4707,0,GREEDY_INCUMBENT
+TEST_002,regular,omnivore,3202.4,Random,True,True,0.1,3.4743,4.97,8.97,49.98,92.1,31.04,42.9,21,13,10,40.5,0.0304,0,RANDOM
+TEST_002,regular,omnivore,3202.4,Greedy,True,True,0.1,4.5443,4.27,8.9,70.69,186.75,42.37,100.0,18,14,10,31.1,0.2561,0,GREEDY
+TEST_002,regular,omnivore,3202.4,Solver A (Backtracking CSP),True,True,0.1,4.5443,4.27,8.9,70.69,186.75,42.37,100.0,18,14,10,31.1,0.7859,128,TIME_LIMIT
+TEST_002,regular,omnivore,3202.4,Solver B (OR-Tools CP-SAT),True,True,0.1,4.5443,4.27,8.9,70.69,186.75,42.37,100.0,18,14,10,31.1,2.5303,0,FEASIBLE
+TEST_003,regular,vegetarian,1623.9,Random,True,True,0.1,3.1229,1.58,3.76,42.89,38.73,29.0,0.0,21,13,10,38.7,0.0048,0,RANDOM
+TEST_003,regular,vegetarian,1623.9,Greedy,True,True,0.1,4.6262,1.43,3.68,14.78,49.35,19.35,14.3,18,10,7,25.3,0.1487,0,GREEDY
+TEST_003,regular,vegetarian,1623.9,Solver A (Backtracking CSP),True,True,0.1,4.6262,1.43,3.68,14.78,49.35,19.35,14.3,18,10,7,25.3,0.7612,640,TIME_LIMIT
+TEST_003,regular,vegetarian,1623.9,Solver B (OR-Tools CP-SAT),True,True,0.1,4.6262,1.43,3.68,14.78,49.35,19.35,14.3,18,10,7,25.3,2.4051,0,FEASIBLE
+TEST_004,regular,vegetarian,2077.5,Random,True,True,0.1,3.315,2.31,7.8,53.41,43.87,33.31,0.0,20,13,9,38.0,0.0021,0,RANDOM
+TEST_004,regular,vegetarian,2077.5,Greedy,True,True,0.1,4.5889,3.59,8.98,25.69,32.66,23.29,0.0,21,9,5,27.7,0.1068,0,GREEDY
+TEST_004,regular,vegetarian,2077.5,Solver A (Backtracking CSP),True,True,0.1,4.5889,3.59,8.98,25.69,32.66,23.29,0.0,21,9,5,27.7,0.773,672,TIME_LIMIT
+TEST_004,regular,vegetarian,2077.5,Solver B (OR-Tools CP-SAT),True,True,0.1,4.5889,3.59,8.98,25.69,32.66,23.29,0.0,21,9,5,27.7,2.3477,0,FEASIBLE
+TEST_005,regular,vegan,1924.2,Random,True,True,0.1,3.1754,2.09,6.27,65.27,66.45,18.92,0.0,19,10,9,31.8,0.0019,0,RANDOM
+TEST_005,regular,vegan,1924.2,Greedy,True,True,0.1,3.9111,1.44,3.25,52.51,49.69,16.3,0.0,21,12,7,23.2,0.0305,0,GREEDY
+TEST_005,regular,vegan,1924.2,Solver A (Backtracking CSP),True,True,0.1,3.9111,1.44,3.25,52.51,49.69,16.3,0.0,21,12,7,23.2,0.7601,2336,TIME_LIMIT
+TEST_005,regular,vegan,1924.2,Solver B (OR-Tools CP-SAT),True,True,0.1,3.9717,2.16,5.23,53.13,48.96,15.16,0.0,21,12,6,24.0,2.2223,0,FEASIBLE
+TEST_006,regular,omnivore,3573.1,Random,True,True,0.1,3.5213,3.42,9.46,82.63,162.09,71.35,28.6,21,16,6,37.8,0.0217,0,RANDOM
+TEST_006,regular,omnivore,3573.1,Greedy,True,True,0.1,4.9541,2.85,10.0,44.54,193.42,54.51,100.0,20,4,5,37.4,0.1541,0,GREEDY
+TEST_006,regular,omnivore,3573.1,Solver A (Backtracking CSP),True,True,0.1,4.9541,2.85,10.0,44.54,193.42,54.51,100.0,20,4,5,37.4,0.7932,192,TIME_LIMIT
+TEST_006,regular,omnivore,3573.1,Solver B (OR-Tools CP-SAT),True,True,0.1,4.9541,2.85,10.0,44.54,193.42,54.51,100.0,20,4,5,37.4,2.3836,0,GREEDY_INCUMBENT
+TEST_007,regular,omnivore,1880.2,Random,True,True,0.1,3.8855,1.38,3.9,46.34,47.67,27.37,14.3,21,16,5,34.0,0.0113,0,RANDOM
+TEST_007,regular,omnivore,1880.2,Greedy,True,True,0.1,4.9191,1.5,4.09,30.92,91.98,26.17,100.0,21,16,8,24.2,0.3303,0,GREEDY
+TEST_007,regular,omnivore,1880.2,Solver A (Backtracking CSP),True,True,0.1,4.9191,1.5,4.09,30.92,91.98,26.17,100.0,21,16,8,24.2,0.8154,96,TIME_LIMIT
+TEST_007,regular,omnivore,1880.2,Solver B (OR-Tools CP-SAT),True,True,0.1,4.9191,1.5,4.09,30.92,91.98,26.17,100.0,21,16,8,24.2,2.3294,0,GREEDY_INCUMBENT
+TEST_008,regular,halal,2614.5,Random,True,True,0.1,4.3911,1.27,2.6,43.91,69.4,42.84,28.6,21,14,7,37.4,0.0051,0,RANDOM
+TEST_008,regular,halal,2614.5,Greedy,True,True,0.1,5.3206,0.24,1.0,48.15,119.94,29.44,100.0,21,15,8,21.4,0.2255,0,GREEDY
+TEST_008,regular,halal,2614.5,Solver A (Backtracking CSP),True,True,0.1,5.3206,0.24,1.0,48.15,119.94,29.44,100.0,21,15,8,21.4,0.757,192,TIME_LIMIT
+TEST_008,regular,halal,2614.5,Solver B (OR-Tools CP-SAT),True,True,0.1,5.3206,0.24,1.0,48.15,119.94,29.44,100.0,21,15,8,21.4,2.4462,0,GREEDY_INCUMBENT
+TEST_009,regular,gluten_free,1778.6,Random,True,True,0.1,3.7651,1.45,2.02,24.01,98.71,48.89,42.9,20,11,6,40.1,0.0021,0,RANDOM
+TEST_009,regular,gluten_free,1778.6,Greedy,True,True,0.1,5.5676,1.56,5.3,40.94,73.49,15.41,100.0,19,13,8,22.9,0.128,0,GREEDY
+TEST_009,regular,gluten_free,1778.6,Solver A (Backtracking CSP),True,True,0.1,5.5676,1.56,5.3,40.94,73.49,15.41,100.0,19,13,8,22.9,0.7612,480,TIME_LIMIT
+TEST_009,regular,gluten_free,1778.6,Solver B (OR-Tools CP-SAT),True,True,0.1,5.5676,1.56,5.3,40.94,73.49,15.41,100.0,19,13,8,22.9,2.3467,0,FEASIBLE
+TEST_010,regular,halal,2154.5,Random,True,True,0.1,3.987,2.0,7.22,40.06,41.54,36.17,28.6,20,12,7,36.7,0.0038,0,RANDOM
+TEST_010,regular,halal,2154.5,Greedy,True,True,0.1,5.1169,1.25,5.34,32.32,85.24,26.01,100.0,19,7,9,21.9,0.2142,0,GREEDY
+TEST_010,regular,halal,2154.5,Solver A (Backtracking CSP),True,True,0.1,5.1169,1.25,5.34,32.32,85.24,26.01,100.0,19,7,9,21.9,0.7859,192,TIME_LIMIT
+TEST_010,regular,halal,2154.5,Solver B (OR-Tools CP-SAT),True,True,0.1,5.1659,2.4,8.86,29.83,85.25,23.99,100.0,19,7,8,23.8,2.4618,0,FEASIBLE
+TEST_011,regular,omnivore,3084.1,Random,True,True,0.1,3.5066,4.15,7.52,51.34,137.17,59.0,14.3,21,16,6,36.4,0.0156,0,RANDOM
+TEST_011,regular,omnivore,3084.1,Greedy,True,True,0.1,5.4649,0.74,2.47,71.51,178.07,43.04,100.0,20,14,7,29.1,0.2499,0,GREEDY
+TEST_011,regular,omnivore,3084.1,Solver A (Backtracking CSP),True,True,0.1,5.4649,0.74,2.47,71.51,178.07,43.04,100.0,20,14,7,29.1,0.7885,128,TIME_LIMIT
+TEST_011,regular,omnivore,3084.1,Solver B (OR-Tools CP-SAT),True,True,0.1,5.4649,0.74,2.47,71.51,178.07,43.04,100.0,20,14,7,29.1,2.5005,0,FEASIBLE
+TEST_012,regular,vegetarian,2786.0,Random,True,True,0.1,2.8646,2.74,7.18,84.36,51.36,42.41,0.0,20,14,11,42.6,0.0042,0,RANDOM
+TEST_012,regular,vegetarian,2786.0,Greedy,True,True,0.1,4.601,1.67,4.28,35.58,74.52,35.49,14.3,18,10,6,29.8,0.1011,0,GREEDY
+TEST_012,regular,vegetarian,2786.0,Solver A (Backtracking CSP),True,True,0.1,4.601,1.67,4.28,35.58,74.52,35.49,14.3,18,10,6,29.8,0.7525,608,TIME_LIMIT
+TEST_012,regular,vegetarian,2786.0,Solver B (OR-Tools CP-SAT),True,True,0.1,4.5976,1.74,4.28,30.23,59.91,33.79,28.6,16,9,8,30.3,2.3379,0,FEASIBLE
+TEST_013,regular,omnivore,2874.9,Random,True,True,0.1,3.7827,4.17,9.75,45.8,106.32,51.69,28.6,21,15,3,37.4,0.0092,0,RANDOM
+TEST_013,regular,omnivore,2874.9,Greedy,True,True,0.1,5.3549,3.09,7.26,32.69,100.82,18.19,100.0,20,10,7,28.8,0.2594,0,GREEDY
+TEST_013,regular,omnivore,2874.9,Solver A (Backtracking CSP),True,True,0.1,5.3549,3.09,7.26,32.69,100.82,18.19,100.0,20,10,7,28.8,0.8008,160,TIME_LIMIT
+TEST_013,regular,omnivore,2874.9,Solver B (OR-Tools CP-SAT),True,True,0.1,5.2223,3.0,7.26,33.09,91.84,19.15,85.7,19,11,6,29.2,2.5189,0,FEASIBLE
+TEST_014,regular,vegetarian,2869.5,Random,True,True,0.1,2.9528,4.05,9.88,102.99,66.26,34.6,0.0,20,14,11,42.6,0.0043,0,RANDOM
+TEST_014,regular,vegetarian,2869.5,Greedy,True,True,0.1,4.5332,2.27,4.54,54.79,91.45,31.69,0.0,21,13,5,31.0,0.1179,0,GREEDY
+TEST_014,regular,vegetarian,2869.5,Solver A (Backtracking CSP),True,True,0.1,4.5332,2.27,4.54,54.79,91.45,31.69,0.0,21,13,5,31.0,0.7553,640,TIME_LIMIT
+TEST_014,regular,vegetarian,2869.5,Solver B (OR-Tools CP-SAT),True,True,0.1,4.5332,2.27,4.54,54.79,91.45,31.69,0.0,21,13,5,31.0,2.3533,0,FEASIBLE
+TEST_015,regular,halal,3350.0,Random,True,True,0.1,3.8675,2.58,6.61,41.57,105.56,55.18,28.6,21,12,6,36.7,0.0164,0,RANDOM
+TEST_015,regular,halal,3350.0,Greedy,True,True,0.1,4.7232,3.04,8.06,54.77,177.84,41.99,100.0,20,11,8,32.9,0.1804,0,GREEDY
+TEST_015,regular,halal,3350.0,Solver A (Backtracking CSP),True,True,0.1,4.7232,3.04,8.06,54.77,177.84,41.99,100.0,20,11,8,32.9,0.7924,320,TIME_LIMIT
+TEST_015,regular,halal,3350.0,Solver B (OR-Tools CP-SAT),True,True,0.1,4.7808,2.84,6.38,48.04,161.13,37.31,100.0,20,11,9,31.1,2.4523,0,FEASIBLE
+TEST_016,regular,vegetarian,1710.3,Random,True,True,0.1,3.0573,1.79,3.23,55.84,32.86,26.64,0.0,21,14,12,38.9,0.0018,0,RANDOM
+TEST_016,regular,vegetarian,1710.3,Greedy,True,True,0.1,4.4089,1.75,6.11,29.51,32.84,17.72,0.0,21,14,6,22.0,0.1143,0,GREEDY
+TEST_016,regular,vegetarian,1710.3,Solver A (Backtracking CSP),True,True,0.1,4.4089,1.75,6.11,29.51,32.84,17.72,0.0,21,14,6,22.0,0.7615,576,TIME_LIMIT
+TEST_016,regular,vegetarian,1710.3,Solver B (OR-Tools CP-SAT),True,True,0.1,4.4089,1.75,6.11,29.51,32.84,17.72,0.0,21,14,6,22.0,2.3224,0,GREEDY_INCUMBENT
+TEST_017,regular,halal,1922.1,Random,True,True,0.1,3.9745,2.3,4.0,36.56,31.81,33.52,14.3,20,12,7,36.7,0.0033,0,RANDOM
+TEST_017,regular,halal,1922.1,Greedy,True,True,0.1,5.2363,0.83,3.46,20.14,67.31,21.24,100.0,21,13,6,23.3,0.2035,0,GREEDY
+TEST_017,regular,halal,1922.1,Solver A (Backtracking CSP),True,True,0.1,5.2363,0.83,3.46,20.14,67.31,21.24,100.0,21,13,6,23.3,0.7882,192,TIME_LIMIT
+TEST_017,regular,halal,1922.1,Solver B (OR-Tools CP-SAT),True,True,0.1,5.2363,0.83,3.46,20.14,67.31,21.24,100.0,21,13,6,23.3,2.3218,0,GREEDY_INCUMBENT
+TEST_018,regular,vegetarian,3093.1,Random,True,True,0.1,3.1709,4.58,9.16,79.59,48.49,34.72,0.0,19,12,9,44.0,0.0051,0,RANDOM
+TEST_018,regular,vegetarian,3093.1,Greedy,True,True,0.1,4.4757,4.64,9.87,20.54,85.44,25.04,28.6,17,13,10,29.1,0.1216,0,GREEDY
+TEST_018,regular,vegetarian,3093.1,Solver A (Backtracking CSP),True,True,0.1,4.4757,4.64,9.87,20.54,85.44,25.04,28.6,17,13,10,29.1,0.7633,640,TIME_LIMIT
+TEST_018,regular,vegetarian,3093.1,Solver B (OR-Tools CP-SAT),True,True,0.1,4.4757,4.64,9.87,20.54,85.44,25.04,28.6,17,13,10,29.1,2.3495,0,FEASIBLE
+TEST_019,regular,halal,1750.5,Random,True,True,0.1,4.05,1.65,4.03,40.36,40.41,21.61,14.3,20,12,7,36.7,0.0041,0,RANDOM
+TEST_019,regular,halal,1750.5,Greedy,True,True,0.1,5.5751,1.32,3.81,13.44,42.36,13.01,100.0,20,13,6,21.8,0.2172,0,GREEDY
+TEST_019,regular,halal,1750.5,Solver A (Backtracking CSP),True,True,0.1,5.5751,1.32,3.81,13.44,42.36,13.01,100.0,20,13,6,21.8,0.7973,192,TIME_LIMIT
+TEST_019,regular,halal,1750.5,Solver B (OR-Tools CP-SAT),True,True,0.1,5.5751,1.32,3.81,13.44,42.36,13.01,100.0,20,13,6,21.8,2.3429,0,GREEDY_INCUMBENT
+TEST_020,regular,halal,2879.8,Random,True,True,0.1,3.8993,2.43,8.86,70.5,81.78,41.54,42.9,20,13,7,35.3,0.0075,0,RANDOM
+TEST_020,regular,halal,2879.8,Greedy,True,True,0.1,4.6741,2.9,5.77,54.45,130.74,27.18,100.0,20,16,10,23.7,0.1124,0,GREEDY
+TEST_020,regular,halal,2879.8,Solver A (Backtracking CSP),True,True,0.1,4.6741,2.9,5.77,54.45,130.74,27.18,100.0,20,16,10,23.7,0.7736,672,TIME_LIMIT
+TEST_020,regular,halal,2879.8,Solver B (OR-Tools CP-SAT),True,True,0.1,4.6342,2.86,5.77,54.73,128.89,26.41,100.0,19,16,10,23.2,2.3625,0,FEASIBLE
+TEST_021,regular,omnivore,2334.7,Random,True,True,0.1,3.8765,1.31,2.25,71.81,32.11,30.99,0.0,21,14,6,37.5,0.0057,0,RANDOM
+TEST_021,regular,omnivore,2334.7,Greedy,True,True,0.1,5.7508,0.41,0.69,28.27,85.23,32.06,100.0,21,15,8,24.3,0.2949,0,GREEDY
+TEST_021,regular,omnivore,2334.7,Solver A (Backtracking CSP),True,True,0.1,5.7508,0.41,0.69,28.27,85.23,32.06,100.0,21,15,8,24.3,0.8042,96,TIME_LIMIT
+TEST_021,regular,omnivore,2334.7,Solver B (OR-Tools CP-SAT),True,True,0.1,5.7508,0.41,0.69,28.27,85.23,32.06,100.0,21,15,8,24.3,2.5247,0,FEASIBLE
+TEST_022,regular,vegetarian,1896.0,Random,True,True,0.1,3.5114,1.98,3.8,36.24,31.58,22.22,0.0,20,12,10,37.5,0.0035,0,RANDOM
+TEST_022,regular,vegetarian,1896.0,Greedy,True,True,0.1,4.8231,2.49,6.89,13.22,32.12,15.0,14.3,20,11,7,27.1,0.1228,0,GREEDY
+TEST_022,regular,vegetarian,1896.0,Solver A (Backtracking CSP),True,True,0.1,4.8231,2.49,6.89,13.22,32.12,15.0,14.3,20,11,7,27.1,0.7787,576,TIME_LIMIT
+TEST_022,regular,vegetarian,1896.0,Solver B (OR-Tools CP-SAT),True,True,0.1,4.766,2.98,6.89,14.11,29.74,12.17,0.0,19,11,6,28.8,2.3682,0,FEASIBLE
+TEST_023,regular,vegetarian,2197.4,Random,True,True,0.1,2.9832,2.23,5.24,77.46,67.37,20.12,0.0,20,11,10,38.6,0.0027,0,RANDOM
+TEST_023,regular,vegetarian,2197.4,Greedy,True,True,0.1,4.3902,1.97,3.21,36.5,39.35,24.87,0.0,21,13,4,23.3,0.1241,0,GREEDY
+TEST_023,regular,vegetarian,2197.4,Solver A (Backtracking CSP),True,True,0.1,4.3902,1.97,3.21,36.5,39.35,24.87,0.0,21,13,4,23.3,0.7733,672,TIME_LIMIT
+TEST_023,regular,vegetarian,2197.4,Solver B (OR-Tools CP-SAT),True,True,0.1,4.3382,1.85,3.21,39.56,30.39,23.64,0.0,20,12,5,23.3,2.3456,0,FEASIBLE
+TEST_024,regular,vegetarian,1514.7,Random,True,True,0.1,3.8609,2.09,4.0,25.86,32.24,19.24,0.0,21,13,10,38.7,0.0028,0,RANDOM
+TEST_024,regular,vegetarian,1514.7,Greedy,True,True,0.1,5.6156,1.88,3.97,10.54,39.46,17.46,42.9,20,13,7,23.6,0.1254,0,GREEDY
+TEST_024,regular,vegetarian,1514.7,Solver A (Backtracking CSP),True,True,0.1,5.6156,1.88,3.97,10.54,39.46,17.46,42.9,20,13,7,23.6,0.7711,512,TIME_LIMIT
+TEST_024,regular,vegetarian,1514.7,Solver B (OR-Tools CP-SAT),True,True,0.1,5.6156,1.88,3.97,10.54,39.46,17.46,42.9,20,13,7,23.6,2.1376,0,GREEDY_INCUMBENT
+TEST_025,regular,gluten_free,2679.4,Random,True,True,0.1,3.7379,3.41,8.56,39.26,150.04,67.54,42.9,19,13,4,39.4,0.0041,0,RANDOM
+TEST_025,regular,gluten_free,2679.4,Greedy,True,True,0.1,4.4548,1.22,4.36,66.24,168.96,39.82,100.0,20,14,9,27.6,0.1341,0,GREEDY
+TEST_025,regular,gluten_free,2679.4,Solver A (Backtracking CSP),True,True,0.1,4.4548,1.22,4.36,66.24,168.96,39.82,100.0,20,14,9,27.6,0.7792,512,TIME_LIMIT
+TEST_025,regular,gluten_free,2679.4,Solver B (OR-Tools CP-SAT),True,True,0.1,4.4548,1.22,4.36,66.24,168.96,39.82,100.0,20,14,9,27.6,2.368,0,FEASIBLE
+TEST_026,regular,omnivore,3134.0,Random,True,True,0.1,4.0756,2.18,5.82,42.49,101.56,50.93,57.1,19,17,7,39.9,0.0133,0,RANDOM
+TEST_026,regular,omnivore,3134.0,Greedy,True,True,0.1,4.5241,1.44,2.69,73.62,182.07,41.08,100.0,18,17,13,28.3,0.1656,0,GREEDY
+TEST_026,regular,omnivore,3134.0,Solver A (Backtracking CSP),True,True,0.1,4.5241,1.44,2.69,73.62,182.07,41.08,100.0,18,17,13,28.3,0.7908,288,TIME_LIMIT
+TEST_026,regular,omnivore,3134.0,Solver B (OR-Tools CP-SAT),True,True,0.1,4.7746,2.31,7.4,50.6,122.66,26.94,100.0,17,16,13,25.3,2.477,0,FEASIBLE
+TEST_027,regular,vegetarian,2716.2,Random,True,True,0.1,3.1559,2.84,9.36,67.12,43.39,34.93,0.0,20,14,11,42.6,0.0041,0,RANDOM
+TEST_027,regular,vegetarian,2716.2,Greedy,True,True,0.1,4.8904,3.49,6.14,13.91,75.37,33.1,42.9,20,13,6,29.4,0.1181,0,GREEDY
+TEST_027,regular,vegetarian,2716.2,Solver A (Backtracking CSP),True,True,0.1,4.8904,3.49,6.14,13.91,75.37,33.1,42.9,20,13,6,29.4,0.7534,576,TIME_LIMIT
+TEST_027,regular,vegetarian,2716.2,Solver B (OR-Tools CP-SAT),True,True,0.1,4.8356,3.88,7.58,11.9,64.57,33.12,42.9,19,12,6,28.7,2.3633,0,FEASIBLE
+TEST_028,regular,halal,2905.1,Random,True,True,0.1,3.9919,1.9,4.07,46.89,62.45,37.08,28.6,20,14,8,38.2,0.0109,0,RANDOM
+TEST_028,regular,halal,2905.1,Greedy,True,True,0.1,5.4455,1.94,8.86,33.84,97.23,27.4,100.0,20,8,7,26.5,0.2394,0,GREEDY
+TEST_028,regular,halal,2905.1,Solver A (Backtracking CSP),True,True,0.1,5.4455,1.94,8.86,33.84,97.23,27.4,100.0,20,8,7,26.5,0.7845,192,TIME_LIMIT
+TEST_028,regular,halal,2905.1,Solver B (OR-Tools CP-SAT),True,True,0.1,5.4455,1.94,8.86,33.84,97.23,27.4,100.0,20,8,7,26.5,2.407,0,GREEDY_INCUMBENT
+TEST_029,regular,vegan,2940.9,Random,True,True,0.1,3.6001,3.1,8.83,90.16,73.73,42.44,0.0,18,12,8,37.2,0.0058,0,RANDOM
+TEST_029,regular,vegan,2940.9,Greedy,True,True,0.1,4.3101,2.55,6.03,61.65,68.64,19.97,0.0,19,10,9,26.4,0.0301,0,GREEDY
+TEST_029,regular,vegan,2940.9,Solver A (Backtracking CSP),True,True,0.1,4.3101,2.55,6.03,61.65,68.64,19.97,0.0,19,10,9,26.4,0.7526,2528,TIME_LIMIT
+TEST_029,regular,vegan,2940.9,Solver B (OR-Tools CP-SAT),True,True,0.1,4.3101,2.55,6.03,61.65,68.64,19.97,0.0,19,10,9,26.4,2.2364,0,FEASIBLE
+TEST_030,regular,vegetarian,2145.6,Random,True,True,0.1,3.4231,2.44,4.81,44.44,57.23,37.19,0.0,21,14,7,38.8,0.0023,0,RANDOM
+TEST_030,regular,vegetarian,2145.6,Greedy,True,True,0.1,4.9738,1.94,4.5,12.19,44.27,18.04,28.6,20,10,6,25.3,0.1147,0,GREEDY
+TEST_030,regular,vegetarian,2145.6,Solver A (Backtracking CSP),True,True,0.1,4.9738,1.94,4.5,12.19,44.27,18.04,28.6,20,10,6,25.3,0.7686,576,TIME_LIMIT
+TEST_030,regular,vegetarian,2145.6,Solver B (OR-Tools CP-SAT),True,True,0.1,5.0211,1.74,3.65,7.76,31.3,9.61,42.9,20,13,4,25.6,2.3346,0,FEASIBLE
+TEST_031,regular,halal,1504.8,Random,True,True,0.1,3.9573,1.74,5.31,29.89,38.76,14.46,28.6,21,12,6,37.1,0.005,0,RANDOM
+TEST_031,regular,halal,1504.8,Greedy,True,True,0.1,5.466,1.1,2.82,13.28,42.18,11.39,100.0,20,12,5,20.9,0.1861,0,GREEDY
+TEST_031,regular,halal,1504.8,Solver A (Backtracking CSP),True,True,0.1,5.466,1.1,2.82,13.28,42.18,11.39,100.0,20,12,5,20.9,0.779,256,TIME_LIMIT
+TEST_031,regular,halal,1504.8,Solver B (OR-Tools CP-SAT),True,True,0.1,5.466,1.1,2.82,13.28,42.18,11.39,100.0,20,12,5,20.9,2.3111,0,GREEDY_INCUMBENT
+TEST_032,regular,omnivore,3204.9,Random,True,True,0.1,3.3709,3.54,7.99,55.82,152.13,69.86,28.6,19,15,7,40.8,0.0085,0,RANDOM
+TEST_032,regular,omnivore,3204.9,Greedy,True,True,0.1,5.0552,1.49,1.98,17.06,118.16,46.1,71.4,19,13,5,31.2,0.2395,0,GREEDY
+TEST_032,regular,omnivore,3204.9,Solver A (Backtracking CSP),True,True,0.1,5.0552,1.49,1.98,17.06,118.16,46.1,71.4,19,13,5,31.2,0.7636,192,TIME_LIMIT
+TEST_032,regular,omnivore,3204.9,Solver B (OR-Tools CP-SAT),True,True,0.1,5.0141,2.37,7.69,16.19,115.18,42.72,71.4,18,12,7,31.0,2.5199,0,FEASIBLE
+TEST_033,regular,halal,2748.8,Random,True,True,0.1,3.8028,3.0,6.78,55.86,68.71,46.26,28.6,21,14,7,37.4,0.0069,0,RANDOM
+TEST_033,regular,halal,2748.8,Greedy,True,True,0.1,4.745,0.55,1.62,62.36,142.0,31.02,100.0,20,17,12,23.6,0.2526,0,GREEDY
+TEST_033,regular,halal,2748.8,Solver A (Backtracking CSP),True,True,0.1,4.745,0.55,1.62,62.36,142.0,31.02,100.0,20,17,12,23.6,0.8257,160,TIME_LIMIT
+TEST_033,regular,halal,2748.8,Solver B (OR-Tools CP-SAT),True,True,0.1,4.745,0.55,1.62,62.36,142.0,31.02,100.0,20,17,12,23.6,2.3403,0,GREEDY_INCUMBENT
+TEST_034,regular,vegetarian,2351.9,Random,True,True,0.1,3.5177,1.64,7.55,48.27,47.29,40.81,14.3,20,14,9,36.5,0.004,0,RANDOM
+TEST_034,regular,vegetarian,2351.9,Greedy,True,True,0.1,5.195,2.1,5.4,14.35,31.38,14.94,42.9,21,14,6,27.5,0.1345,0,GREEDY
+TEST_034,regular,vegetarian,2351.9,Solver A (Backtracking CSP),True,True,0.1,5.195,2.1,5.4,14.35,31.38,14.94,42.9,21,14,6,27.5,0.7582,576,TIME_LIMIT
+TEST_034,regular,vegetarian,2351.9,Solver B (OR-Tools CP-SAT),True,True,0.1,5.1958,2.43,5.4,14.6,28.41,12.15,42.9,21,14,6,29.6,2.399,0,FEASIBLE
+TEST_035,regular,omnivore,1965.3,Random,True,True,0.1,3.9028,1.27,3.17,39.29,58.39,32.31,28.6,21,16,5,34.0,0.0078,0,RANDOM
+TEST_035,regular,omnivore,1965.3,Greedy,True,True,0.1,5.207,2.17,3.58,22.72,40.56,15.93,71.4,18,12,8,25.8,0.3545,0,GREEDY
+TEST_035,regular,omnivore,1965.3,Solver A (Backtracking CSP),True,True,0.1,5.207,2.17,3.58,22.72,40.56,15.93,71.4,18,12,8,25.8,0.8088,32,TIME_LIMIT
+TEST_035,regular,omnivore,1965.3,Solver B (OR-Tools CP-SAT),True,True,0.1,5.207,2.17,3.58,22.72,40.56,15.93,71.4,18,12,8,25.8,2.5786,0,FEASIBLE
+TEST_036,regular,omnivore,2397.1,Random,True,True,0.1,4.197,1.66,4.8,53.45,47.64,39.39,0.0,21,14,6,37.5,0.0071,0,RANDOM
+TEST_036,regular,omnivore,2397.1,Greedy,True,True,0.1,5.1114,0.33,0.78,54.63,136.94,33.06,100.0,21,17,8,23.9,0.2674,0,GREEDY
+TEST_036,regular,omnivore,2397.1,Solver A (Backtracking CSP),True,True,0.1,5.1114,0.33,0.78,54.63,136.94,33.06,100.0,21,17,8,23.9,0.7619,64,TIME_LIMIT
+TEST_036,regular,omnivore,2397.1,Solver B (OR-Tools CP-SAT),True,True,0.1,5.1114,0.33,0.78,54.63,136.94,33.06,100.0,21,17,8,23.9,2.3369,0,GREEDY_INCUMBENT
+TEST_037,regular,gluten_free,2910.2,Random,True,True,0.1,3.639,1.34,3.78,59.36,112.81,62.19,0.0,20,12,3,44.2,0.0059,0,RANDOM
+TEST_037,regular,gluten_free,2910.2,Greedy,True,True,0.1,4.9554,1.84,5.3,45.13,75.34,25.92,100.0,21,14,9,29.4,0.1519,0,GREEDY
+TEST_037,regular,gluten_free,2910.2,Solver A (Backtracking CSP),True,True,0.1,4.9554,1.84,5.3,45.13,75.34,25.92,100.0,21,14,9,29.4,0.7678,480,TIME_LIMIT
+TEST_037,regular,gluten_free,2910.2,Solver B (OR-Tools CP-SAT),True,True,0.1,4.9554,1.84,5.3,45.13,75.34,25.92,100.0,21,14,9,29.4,2.3784,0,FEASIBLE
+TEST_038,regular,omnivore,2157.1,Random,True,True,0.1,3.7797,1.27,4.63,44.92,81.69,37.89,14.3,21,18,4,38.3,0.0115,0,RANDOM
+TEST_038,regular,omnivore,2157.1,Greedy,True,True,0.1,4.9097,0.92,1.53,39.44,77.62,17.44,100.0,21,19,8,25.9,0.3125,0,GREEDY
+TEST_038,regular,omnivore,2157.1,Solver A (Backtracking CSP),True,True,0.1,4.9097,0.92,1.53,39.44,77.62,17.44,100.0,21,19,8,25.9,0.7611,64,TIME_LIMIT
+TEST_038,regular,omnivore,2157.1,Solver B (OR-Tools CP-SAT),True,True,0.1,4.9097,0.92,1.53,39.44,77.62,17.44,100.0,21,19,8,25.9,2.3981,0,GREEDY_INCUMBENT
+TEST_039,regular,vegetarian,2401.1,Random,True,True,0.1,3.3675,1.8,5.49,61.36,40.25,33.86,0.0,19,14,11,40.7,0.0031,0,RANDOM
+TEST_039,regular,vegetarian,2401.1,Greedy,True,True,0.1,4.603,1.9,4.03,37.79,33.68,28.81,0.0,21,13,7,24.0,0.1405,0,GREEDY
+TEST_039,regular,vegetarian,2401.1,Solver A (Backtracking CSP),True,True,0.1,4.603,1.9,4.03,37.79,33.68,28.81,0.0,21,13,7,24.0,0.7701,480,TIME_LIMIT
+TEST_039,regular,vegetarian,2401.1,Solver B (OR-Tools CP-SAT),True,True,0.1,4.603,1.9,4.03,37.79,33.68,28.81,0.0,21,13,7,24.0,1.9842,0,GREEDY_INCUMBENT
+TEST_040,regular,halal,1801.8,Random,True,True,0.1,4.5253,1.34,3.91,21.26,39.54,21.57,14.3,21,14,7,40.0,0.0064,0,RANDOM
+TEST_040,regular,halal,1801.8,Greedy,True,True,0.1,5.3074,0.16,0.37,38.3,88.25,20.64,100.0,21,14,7,20.4,0.2095,0,GREEDY
+TEST_040,regular,halal,1801.8,Solver A (Backtracking CSP),True,True,0.1,5.3074,0.16,0.37,38.3,88.25,20.64,100.0,21,14,7,20.4,0.7639,192,TIME_LIMIT
+TEST_040,regular,halal,1801.8,Solver B (OR-Tools CP-SAT),True,True,0.1,5.3074,0.16,0.37,38.3,88.25,20.64,100.0,21,14,7,20.4,2.4526,0,GREEDY_INCUMBENT
+TEST_041,regular,vegan,2962.7,Random,True,True,0.1,3.6955,3.22,9.5,76.42,76.59,43.41,0.0,18,12,8,37.2,0.0056,0,RANDOM
+TEST_041,regular,vegan,2962.7,Greedy,True,True,0.1,4.534,1.81,4.71,48.05,64.2,13.6,0.0,19,10,9,26.4,0.025,0,GREEDY
+TEST_041,regular,vegan,2962.7,Solver A (Backtracking CSP),True,True,0.1,4.534,1.81,4.71,48.05,64.2,13.6,0.0,19,10,9,26.4,0.7568,2656,TIME_LIMIT
+TEST_041,regular,vegan,2962.7,Solver B (OR-Tools CP-SAT),True,True,0.1,4.5009,1.2,3.2,47.15,64.15,12.09,0.0,18,10,10,28.1,2.265,0,FEASIBLE
+TEST_042,regular,vegetarian,2767.4,Random,True,True,0.1,2.8773,2.28,6.55,83.36,51.04,43.01,0.0,20,14,11,42.6,0.0116,0,RANDOM
+TEST_042,regular,vegetarian,2767.4,Greedy,True,True,0.1,4.6178,1.59,4.98,35.98,58.96,37.36,14.3,18,10,7,29.5,0.2609,0,GREEDY
+TEST_042,regular,vegetarian,2767.4,Solver A (Backtracking CSP),True,True,0.1,4.6178,1.59,4.98,35.98,58.96,37.36,14.3,18,10,7,29.5,0.8028,288,TIME_LIMIT
+TEST_042,regular,vegetarian,2767.4,Solver B (OR-Tools CP-SAT),True,True,0.1,4.6178,1.59,4.98,35.98,58.96,37.36,14.3,18,10,7,29.5,2.5162,0,GREEDY_INCUMBENT
+TEST_043,regular,vegan,1477.2,Random,True,True,0.1,2.9448,2.1,4.98,56.24,70.59,21.35,0.0,17,13,9,32.0,0.0015,0,RANDOM
+TEST_043,regular,vegan,1477.2,Greedy,True,True,0.1,3.9784,1.46,6.89,36.91,49.39,14.03,0.0,21,13,8,23.4,0.0532,0,GREEDY
+TEST_043,regular,vegan,1477.2,Solver A (Backtracking CSP),True,True,0.1,3.9784,1.46,6.89,36.91,49.39,14.03,0.0,21,13,8,23.4,0.7614,1312,TIME_LIMIT
+TEST_043,regular,vegan,1477.2,Solver B (OR-Tools CP-SAT),True,True,0.1,3.9784,1.46,6.89,36.91,49.39,14.03,0.0,21,13,8,23.4,2.2985,0,GREEDY_INCUMBENT
+TEST_044,regular,halal,1919.3,Random,True,True,0.1,3.9525,1.09,3.12,27.31,28.43,22.48,14.3,21,14,7,40.0,0.0399,0,RANDOM
+TEST_044,regular,halal,1919.3,Greedy,True,True,0.1,5.1567,2.54,6.31,40.57,57.27,11.32,100.0,15,5,8,25.8,0.9698,0,GREEDY
+TEST_044,regular,halal,1919.3,Solver A (Backtracking CSP),True,True,0.1,5.1567,2.54,6.31,40.57,57.27,11.32,100.0,15,5,8,25.8,2.2898,32,TIME_LIMIT
+TEST_044,regular,halal,1919.3,Solver B (OR-Tools CP-SAT),True,True,0.1,5.1567,2.54,6.31,40.57,57.27,11.32,100.0,15,5,8,25.8,3.347,0,GREEDY_INCUMBENT
+TEST_045,regular,omnivore,3113.3,Random,True,True,0.1,3.4796,4.91,8.38,52.02,136.37,59.64,14.3,21,16,6,36.4,0.0454,0,RANDOM
+TEST_045,regular,omnivore,3113.3,Greedy,True,True,0.1,4.9001,3.6,6.47,39.55,152.34,40.25,85.7,20,11,6,33.0,0.4433,0,GREEDY
+TEST_045,regular,omnivore,3113.3,Solver A (Backtracking CSP),True,True,0.1,4.9001,3.6,6.47,39.55,152.34,40.25,85.7,20,11,6,33.0,0.9632,32,TIME_LIMIT
+TEST_045,regular,omnivore,3113.3,Solver B (OR-Tools CP-SAT),True,True,0.1,4.9001,3.6,6.47,39.55,152.34,40.25,85.7,20,11,6,33.0,2.9753,0,FEASIBLE
+TEST_046,regular,vegan,2352.8,Random,True,True,0.1,3.344,2.63,9.95,56.42,41.11,40.69,0.0,18,11,7,31.7,0.0033,0,RANDOM
+TEST_046,regular,vegan,2352.8,Greedy,True,True,0.1,4.0325,3.35,7.24,34.65,49.35,17.53,0.0,21,11,9,23.8,0.0454,0,GREEDY
+TEST_046,regular,vegan,2352.8,Solver A (Backtracking CSP),True,True,0.1,4.0325,3.35,7.24,34.65,49.35,17.53,0.0,21,11,9,23.8,0.755,1792,TIME_LIMIT
+TEST_046,regular,vegan,2352.8,Solver B (OR-Tools CP-SAT),True,True,0.1,4.0593,3.2,7.24,35.87,46.89,15.96,0.0,20,12,8,24.6,2.293,0,FEASIBLE
+TEST_047,regular,gluten_free,1687.6,Random,True,True,0.1,3.5101,1.52,3.53,25.13,89.94,46.66,28.6,20,11,6,40.1,0.0052,0,RANDOM
+TEST_047,regular,gluten_free,1687.6,Greedy,True,True,0.1,5.0317,0.89,1.72,47.59,80.08,15.46,100.0,18,12,7,23.2,0.2694,0,GREEDY
+TEST_047,regular,gluten_free,1687.6,Solver A (Backtracking CSP),True,True,0.1,5.0317,0.89,1.72,47.59,80.08,15.46,100.0,18,12,7,23.2,0.7772,192,TIME_LIMIT
+TEST_047,regular,gluten_free,1687.6,Solver B (OR-Tools CP-SAT),True,True,0.1,5.0317,0.89,1.72,47.59,80.08,15.46,100.0,18,12,7,23.2,2.0962,0,GREEDY_INCUMBENT
+TEST_048,regular,omnivore,1524.8,Random,True,True,0.1,3.7571,0.7,1.8,39.46,41.43,22.87,14.3,21,16,6,36.9,0.0097,0,RANDOM
+TEST_048,regular,omnivore,1524.8,Greedy,True,True,0.1,5.6092,1.65,4.02,10.3,53.99,17.36,100.0,20,16,7,26.4,0.4973,0,GREEDY
+TEST_048,regular,omnivore,1524.8,Solver A (Backtracking CSP),True,True,0.1,5.6092,1.65,4.02,10.3,53.99,17.36,100.0,20,16,7,26.4,1.3864,32,TIME_LIMIT
+TEST_048,regular,omnivore,1524.8,Solver B (OR-Tools CP-SAT),True,True,0.1,5.6092,1.65,4.02,10.3,53.99,17.36,100.0,20,16,7,26.4,2.7401,0,GREEDY_INCUMBENT
+TEST_049,regular,omnivore,1764.1,Random,True,True,0.1,3.7802,1.42,3.88,33.09,61.83,35.01,14.3,21,14,4,40.0,0.015,0,RANDOM
+TEST_049,regular,omnivore,1764.1,Greedy,True,True,0.1,5.1475,1.81,4.59,9.66,55.92,23.74,100.0,20,9,8,22.5,0.6492,0,GREEDY
+TEST_049,regular,omnivore,1764.1,Solver A (Backtracking CSP),True,True,0.1,5.1475,1.81,4.59,9.66,55.92,23.74,100.0,20,9,8,22.5,1.3899,32,TIME_LIMIT
+TEST_049,regular,omnivore,1764.1,Solver B (OR-Tools CP-SAT),True,True,0.1,5.1475,1.81,4.59,9.66,55.92,23.74,100.0,20,9,8,22.5,2.5816,0,GREEDY_INCUMBENT
+TEST_050,regular,omnivore,1955.6,Random,True,True,0.1,4.1252,2.07,7.86,27.28,57.54,26.57,28.6,19,12,8,36.2,0.0209,0,RANDOM
+TEST_050,regular,omnivore,1955.6,Greedy,True,True,0.1,5.3358,0.25,0.66,34.32,47.15,18.25,100.0,21,17,7,24.8,0.5843,0,GREEDY
+TEST_050,regular,omnivore,1955.6,Solver A (Backtracking CSP),True,True,0.1,5.3358,0.25,0.66,34.32,47.15,18.25,100.0,21,17,7,24.8,0.8207,32,TIME_LIMIT
+TEST_050,regular,omnivore,1955.6,Solver B (OR-Tools CP-SAT),True,True,0.1,5.3358,0.25,0.66,34.32,47.15,18.25,100.0,21,17,7,24.8,2.8318,0,GREEDY_INCUMBENT
+TEST_051,regular,vegetarian,2707.0,Random,True,True,0.1,3.0897,2.71,9.05,66.62,43.24,35.14,0.0,20,14,11,42.6,0.0078,0,RANDOM
+TEST_051,regular,vegetarian,2707.0,Greedy,True,True,0.1,4.7153,1.17,3.45,16.48,60.04,27.74,28.6,19,14,6,25.8,0.1584,0,GREEDY
+TEST_051,regular,vegetarian,2707.0,Solver A (Backtracking CSP),True,True,0.1,4.7153,1.17,3.45,16.48,60.04,27.74,28.6,19,14,6,25.8,0.7797,320,TIME_LIMIT
+TEST_051,regular,vegetarian,2707.0,Solver B (OR-Tools CP-SAT),True,True,0.1,4.7153,1.17,3.45,16.48,60.04,27.74,28.6,19,14,6,25.8,2.406,0,GREEDY_INCUMBENT
+TEST_052,regular,vegetarian,2081.8,Random,True,True,0.1,3.5016,2.48,7.99,43.36,44.92,30.33,0.0,20,13,9,38.0,0.0031,0,RANDOM
+TEST_052,regular,vegetarian,2081.8,Greedy,True,True,0.1,4.7929,1.25,3.9,11.64,48.64,12.87,0.0,21,13,8,24.3,0.1678,0,GREEDY
+TEST_052,regular,vegetarian,2081.8,Solver A (Backtracking CSP),True,True,0.1,4.7929,1.25,3.9,11.64,48.64,12.87,0.0,21,13,8,24.3,0.7644,288,TIME_LIMIT
+TEST_052,regular,vegetarian,2081.8,Solver B (OR-Tools CP-SAT),True,True,0.1,4.7929,1.25,3.9,11.64,48.64,12.87,0.0,21,13,8,24.3,2.5507,0,GREEDY_INCUMBENT
+TEST_053,regular,omnivore,1362.3,Random,True,True,0.1,4.0999,1.56,3.61,19.08,48.78,22.81,42.9,20,15,6,35.6,0.0046,0,RANDOM
+TEST_053,regular,omnivore,1362.3,Greedy,True,True,0.1,5.0488,2.76,9.78,16.59,29.45,8.34,100.0,20,16,6,24.6,0.2232,0,GREEDY
+TEST_053,regular,omnivore,1362.3,Solver A (Backtracking CSP),True,True,0.1,5.0488,2.76,9.78,16.59,29.45,8.34,100.0,20,16,6,24.6,0.7703,288,TIME_LIMIT
+TEST_053,regular,omnivore,1362.3,Solver B (OR-Tools CP-SAT),True,True,0.1,5.0488,2.76,9.78,16.59,29.45,8.34,100.0,20,16,6,24.6,2.4676,0,GREEDY_INCUMBENT
+TEST_054,regular,halal,1678.0,Random,True,True,0.1,3.8823,1.56,3.83,39.19,22.51,26.58,0.0,20,12,7,36.7,0.0049,0,RANDOM
+TEST_054,regular,halal,1678.0,Greedy,True,True,0.1,5.4187,1.06,3.16,19.07,41.19,13.28,100.0,20,7,3,27.5,0.2876,0,GREEDY
+TEST_054,regular,halal,1678.0,Solver A (Backtracking CSP),True,True,0.1,5.4187,1.06,3.16,19.07,41.19,13.28,100.0,20,7,3,27.5,0.7587,64,TIME_LIMIT
+TEST_054,regular,halal,1678.0,Solver B (OR-Tools CP-SAT),True,True,0.1,5.4187,1.06,3.16,19.07,41.19,13.28,100.0,20,7,3,27.5,2.5875,0,GREEDY_INCUMBENT
+TEST_055,regular,vegetarian,1514.8,Random,True,True,0.1,3.7179,2.09,4.0,25.86,32.24,19.24,0.0,21,13,10,38.7,0.0027,0,RANDOM
+TEST_055,regular,vegetarian,1514.8,Greedy,True,True,0.1,5.3254,2.89,8.44,12.69,20.04,6.39,14.3,21,14,9,26.7,0.1489,0,GREEDY
+TEST_055,regular,vegetarian,1514.8,Solver A (Backtracking CSP),True,True,0.1,5.3254,2.89,8.44,12.69,20.04,6.39,14.3,21,14,9,26.7,0.7748,256,TIME_LIMIT
+TEST_055,regular,vegetarian,1514.8,Solver B (OR-Tools CP-SAT),True,True,0.1,5.3254,2.89,8.44,12.69,20.04,6.39,14.3,21,14,9,26.7,2.3919,0,GREEDY_INCUMBENT
+TEST_056,regular,omnivore,1914.6,Random,True,True,0.1,3.5357,1.4,4.03,48.26,62.8,49.77,0.0,21,12,5,39.9,0.0092,0,RANDOM
+TEST_056,regular,omnivore,1914.6,Greedy,True,True,0.1,5.5684,2.47,7.71,16.61,51.56,20.92,42.9,20,11,5,23.2,0.4609,0,GREEDY
+TEST_056,regular,omnivore,1914.6,Solver A (Backtracking CSP),True,True,0.1,5.5684,2.47,7.71,16.61,51.56,20.92,42.9,20,11,5,23.2,1.3398,32,TIME_LIMIT
+TEST_056,regular,omnivore,1914.6,Solver B (OR-Tools CP-SAT),True,True,0.1,5.5684,2.47,7.71,16.61,51.56,20.92,42.9,20,11,5,23.2,3.1126,0,GREEDY_INCUMBENT
+TEST_057,regular,halal,2039.1,Random,True,True,0.1,4.3422,1.62,3.82,28.08,30.17,24.49,28.6,20,12,7,36.7,0.0069,0,RANDOM
+TEST_057,regular,halal,2039.1,Greedy,True,True,0.1,5.3319,1.96,4.33,35.27,88.95,20.98,100.0,21,13,6,27.7,0.3913,0,GREEDY
+TEST_057,regular,halal,2039.1,Solver A (Backtracking CSP),True,True,0.1,5.3319,1.96,4.33,35.27,88.95,20.98,100.0,21,13,6,27.7,1.0559,32,TIME_LIMIT
+TEST_057,regular,halal,2039.1,Solver B (OR-Tools CP-SAT),True,True,0.1,5.3319,1.96,4.33,35.27,88.95,20.98,100.0,21,13,6,27.7,2.6505,0,GREEDY_INCUMBENT
+TEST_058,regular,halal,2032.3,Random,True,True,0.1,4.484,1.58,3.5,47.41,31.22,23.36,14.3,20,12,7,36.7,0.006,0,RANDOM
+TEST_058,regular,halal,2032.3,Greedy,True,True,0.1,5.2018,0.27,0.72,33.68,80.26,24.46,100.0,21,18,10,23.5,0.3089,0,GREEDY
+TEST_058,regular,halal,2032.3,Solver A (Backtracking CSP),True,True,0.1,5.2018,0.27,0.72,33.68,80.26,24.46,100.0,21,18,10,23.5,0.9961,32,TIME_LIMIT
+TEST_058,regular,halal,2032.3,Solver B (OR-Tools CP-SAT),True,True,0.1,5.2018,0.27,0.72,33.68,80.26,24.46,100.0,21,18,10,23.5,2.6182,0,GREEDY_INCUMBENT
+TEST_059,regular,omnivore,1836.3,Random,True,True,0.1,4.1034,1.26,3.37,37.29,45.51,28.84,28.6,21,16,5,34.0,0.0065,0,RANDOM
+TEST_059,regular,omnivore,1836.3,Greedy,True,True,0.1,5.4758,1.1,4.15,27.82,73.11,18.79,100.0,21,11,4,28.1,0.4023,0,GREEDY
+TEST_059,regular,omnivore,1836.3,Solver A (Backtracking CSP),True,True,0.1,5.4758,1.1,4.15,27.82,73.11,18.79,100.0,21,11,4,28.1,0.8997,32,TIME_LIMIT
+TEST_059,regular,omnivore,1836.3,Solver B (OR-Tools CP-SAT),True,True,0.1,5.4758,1.1,4.15,27.82,73.11,18.79,100.0,21,11,4,28.1,2.6849,0,GREEDY_INCUMBENT
+TEST_060,regular,omnivore,2596.6,Random,True,True,0.1,3.9157,1.81,4.01,56.54,50.89,35.49,0.0,21,14,5,35.2,0.0119,0,RANDOM
+TEST_060,regular,omnivore,2596.6,Greedy,True,True,0.1,5.1179,0.29,1.68,53.14,140.03,37.52,100.0,21,15,8,23.8,0.6175,0,GREEDY
+TEST_060,regular,omnivore,2596.6,Solver A (Backtracking CSP),True,True,0.1,5.1179,0.29,1.68,53.14,140.03,37.52,100.0,21,15,8,23.8,1.6236,32,TIME_LIMIT
+TEST_060,regular,omnivore,2596.6,Solver B (OR-Tools CP-SAT),True,True,0.1,5.1179,0.29,1.68,53.14,140.03,37.52,100.0,21,15,8,23.8,3.2556,0,GREEDY_INCUMBENT
+TEST_061,regular,omnivore,2832.4,Random,True,True,0.1,4.0884,4.67,9.91,34.74,83.32,33.48,28.6,21,15,2,37.2,0.0157,0,RANDOM
+TEST_061,regular,omnivore,2832.4,Greedy,True,True,0.1,4.7212,0.16,0.38,58.22,129.82,40.44,100.0,21,16,6,23.1,0.4394,0,GREEDY
+TEST_061,regular,omnivore,2832.4,Solver A (Backtracking CSP),True,True,0.1,4.7212,0.16,0.38,58.22,129.82,40.44,100.0,21,16,6,23.1,1.1887,32,TIME_LIMIT
+TEST_061,regular,omnivore,2832.4,Solver B (OR-Tools CP-SAT),True,True,0.1,4.7212,0.16,0.38,58.22,129.82,40.44,100.0,21,16,6,23.1,2.7205,0,GREEDY_INCUMBENT
+TEST_062,regular,omnivore,3316.4,Random,True,True,0.1,3.4857,3.1,9.21,71.63,116.15,61.19,0.0,21,14,4,43.0,0.0245,0,RANDOM
+TEST_062,regular,omnivore,3316.4,Greedy,True,True,0.1,5.0227,4.16,9.97,59.94,141.39,26.76,100.0,21,15,6,30.7,0.3238,0,GREEDY
+TEST_062,regular,omnivore,3316.4,Solver A (Backtracking CSP),True,True,0.1,5.0227,4.16,9.97,59.94,141.39,26.76,100.0,21,15,6,30.7,0.7845,64,TIME_LIMIT
+TEST_062,regular,omnivore,3316.4,Solver B (OR-Tools CP-SAT),True,True,0.1,4.9688,3.8,8.03,57.28,131.45,26.25,85.7,19,14,6,30.6,2.6375,0,FEASIBLE
+TEST_063,regular,vegetarian,1674.2,Random,True,True,0.1,3.51,1.36,5.6,31.34,34.77,25.98,0.0,21,13,10,38.7,0.0046,0,RANDOM
+TEST_063,regular,vegetarian,1674.2,Greedy,True,True,0.1,4.8859,2.41,5.03,8.41,36.11,21.83,42.9,18,8,7,28.2,0.2181,0,GREEDY
+TEST_063,regular,vegetarian,1674.2,Solver A (Backtracking CSP),True,True,0.1,4.8859,2.41,5.03,8.41,36.11,21.83,42.9,18,8,7,28.2,0.7802,160,TIME_LIMIT
+TEST_063,regular,vegetarian,1674.2,Solver B (OR-Tools CP-SAT),True,True,0.1,4.8859,2.41,5.03,8.41,36.11,21.83,42.9,18,8,7,28.2,2.5187,0,GREEDY_INCUMBENT
+TEST_064,regular,halal,2180.7,Random,True,True,0.1,4.0599,1.23,2.46,46.94,72.77,20.2,28.6,20,15,5,37.5,0.0092,0,RANDOM
+TEST_064,regular,halal,2180.7,Greedy,True,True,0.1,5.3128,1.04,2.55,24.84,46.69,12.77,100.0,21,14,9,24.5,0.2876,0,GREEDY
+TEST_064,regular,halal,2180.7,Solver A (Backtracking CSP),True,True,0.1,5.3128,1.04,2.55,24.84,46.69,12.77,100.0,21,14,9,24.5,0.7785,96,TIME_LIMIT
+TEST_064,regular,halal,2180.7,Solver B (OR-Tools CP-SAT),True,True,0.1,5.3128,1.04,2.55,24.84,46.69,12.77,100.0,21,14,9,24.5,2.5952,0,GREEDY_INCUMBENT
+TEST_065,regular,omnivore,1570.6,Random,True,True,0.1,3.7204,2.39,4.65,43.8,44.54,30.88,14.3,21,17,3,38.2,0.0055,0,RANDOM
+TEST_065,regular,omnivore,1570.6,Greedy,True,True,0.1,5.7675,0.94,4.29,12.58,35.23,15.71,71.4,19,12,8,24.0,0.3214,0,GREEDY
+TEST_065,regular,omnivore,1570.6,Solver A (Backtracking CSP),True,True,0.1,5.7675,0.94,4.29,12.58,35.23,15.71,71.4,19,12,8,24.0,0.7833,32,TIME_LIMIT
+TEST_065,regular,omnivore,1570.6,Solver B (OR-Tools CP-SAT),True,True,0.1,5.7675,0.94,4.29,12.58,35.23,15.71,71.4,19,12,8,24.0,2.6076,0,GREEDY_INCUMBENT
+TEST_066,regular,omnivore,2365.4,Random,True,True,0.1,3.2764,2.36,7.42,71.84,52.79,51.21,0.0,21,14,7,41.8,0.0064,0,RANDOM
+TEST_066,regular,omnivore,2365.4,Greedy,True,True,0.1,5.8023,0.94,3.87,29.93,70.41,23.61,100.0,20,13,7,26.4,0.3202,0,GREEDY
+TEST_066,regular,omnivore,2365.4,Solver A (Backtracking CSP),True,True,0.1,5.8023,0.94,3.87,29.93,70.41,23.61,100.0,20,13,7,26.4,0.7978,32,TIME_LIMIT
+TEST_066,regular,omnivore,2365.4,Solver B (OR-Tools CP-SAT),True,True,0.1,5.8023,0.94,3.87,29.93,70.41,23.61,100.0,20,13,7,26.4,2.7155,0,GREEDY_INCUMBENT
+TEST_067,regular,halal,1845.8,Random,True,True,0.1,3.6322,1.9,3.98,50.24,49.09,17.75,0.0,20,15,7,36.0,0.0081,0,RANDOM
+TEST_067,regular,halal,1845.8,Greedy,True,True,0.1,5.227,1.67,4.18,18.49,57.26,21.11,100.0,21,12,8,23.5,0.295,0,GREEDY
+TEST_067,regular,halal,1845.8,Solver A (Backtracking CSP),True,True,0.1,5.227,1.67,4.18,18.49,57.26,21.11,100.0,21,12,8,23.5,0.8008,96,TIME_LIMIT
+TEST_067,regular,halal,1845.8,Solver B (OR-Tools CP-SAT),True,True,0.1,5.227,1.67,4.18,18.49,57.26,21.11,100.0,21,12,8,23.5,2.3011,0,GREEDY_INCUMBENT
+TEST_068,regular,vegetarian,2632.4,Random,True,True,0.1,2.8723,2.2,6.48,98.43,56.09,37.99,0.0,20,14,11,42.6,0.0052,0,RANDOM
+TEST_068,regular,vegetarian,2632.4,Greedy,True,True,0.1,4.3607,2.4,5.98,44.71,79.75,46.94,0.0,20,12,6,31.3,0.1551,0,GREEDY
+TEST_068,regular,vegetarian,2632.4,Solver A (Backtracking CSP),True,True,0.1,4.3607,2.4,5.98,44.71,79.75,46.94,0.0,20,12,6,31.3,0.7772,448,TIME_LIMIT
+TEST_068,regular,vegetarian,2632.4,Solver B (OR-Tools CP-SAT),True,True,0.1,4.3607,2.4,5.98,44.71,79.75,46.94,0.0,20,12,6,31.3,2.4043,0,GREEDY_INCUMBENT
+TEST_069,regular,vegetarian,1827.0,Random,True,True,0.1,3.4613,1.95,5.08,56.21,36.72,31.25,0.0,20,13,9,38.0,0.0033,0,RANDOM
+TEST_069,regular,vegetarian,1827.0,Greedy,True,True,0.1,4.7941,2.42,5.78,39.04,40.27,16.39,0.0,21,14,6,21.9,0.1768,0,GREEDY
+TEST_069,regular,vegetarian,1827.0,Solver A (Backtracking CSP),True,True,0.1,4.7941,2.42,5.78,39.04,40.27,16.39,0.0,21,14,6,21.9,0.7638,288,TIME_LIMIT
+TEST_069,regular,vegetarian,1827.0,Solver B (OR-Tools CP-SAT),True,True,0.1,4.7941,2.42,5.78,39.04,40.27,16.39,0.0,21,14,6,21.9,2.268,0,GREEDY_INCUMBENT
+TEST_070,regular,omnivore,1551.7,Random,True,True,0.1,3.794,1.18,2.44,40.05,47.01,19.94,28.6,21,16,6,36.9,0.0061,0,RANDOM
+TEST_070,regular,omnivore,1551.7,Greedy,True,True,0.1,4.7478,1.65,4.18,8.59,67.6,27.27,71.4,19,3,6,28.1,0.3621,0,GREEDY
+TEST_070,regular,omnivore,1551.7,Solver A (Backtracking CSP),True,True,0.1,4.7478,1.65,4.18,8.59,67.6,27.27,71.4,19,3,6,28.1,1.3219,32,TIME_LIMIT
+TEST_070,regular,omnivore,1551.7,Solver B (OR-Tools CP-SAT),True,True,0.1,4.7478,1.65,4.18,8.59,67.6,27.27,71.4,19,3,6,28.1,2.8866,0,GREEDY_INCUMBENT
+TEST_071,regular,omnivore,1414.2,Random,True,True,0.1,4.169,0.88,1.96,22.85,38.19,21.27,28.6,21,15,6,35.4,0.0059,0,RANDOM
+TEST_071,regular,omnivore,1414.2,Greedy,True,True,0.1,4.945,4.17,9.86,20.62,60.7,16.41,100.0,20,12,7,23.2,0.2189,0,GREEDY
+TEST_071,regular,omnivore,1414.2,Solver A (Backtracking CSP),True,True,0.1,4.945,4.17,9.86,20.62,60.7,16.41,100.0,20,12,7,23.2,0.7881,192,TIME_LIMIT
+TEST_071,regular,omnivore,1414.2,Solver B (OR-Tools CP-SAT),True,True,0.1,4.945,4.17,9.86,20.62,60.7,16.41,100.0,20,12,7,23.2,2.5432,0,GREEDY_INCUMBENT
+TEST_072,regular,omnivore,2086.5,Random,True,True,0.1,4.6279,2.1,6.38,31.71,59.61,28.94,28.6,21,16,5,34.0,0.0068,0,RANDOM
+TEST_072,regular,omnivore,2086.5,Greedy,True,True,0.1,5.2044,0.2,0.51,47.03,112.71,28.34,100.0,21,18,7,21.0,0.3536,0,GREEDY
+TEST_072,regular,omnivore,2086.5,Solver A (Backtracking CSP),True,True,0.1,5.2044,0.2,0.51,47.03,112.71,28.34,100.0,21,18,7,21.0,0.8498,32,TIME_LIMIT
+TEST_072,regular,omnivore,2086.5,Solver B (OR-Tools CP-SAT),True,True,0.1,5.2044,0.2,0.51,47.03,112.71,28.34,100.0,21,18,7,21.0,2.6973,0,GREEDY_INCUMBENT
+TEST_073,regular,vegetarian,3064.7,Random,True,True,0.1,2.9644,4.25,8.32,114.38,47.74,36.36,0.0,19,12,9,44.0,0.0131,0,RANDOM
+TEST_073,regular,vegetarian,3064.7,Greedy,True,True,0.1,4.3418,3.28,8.89,58.75,97.47,31.41,14.3,19,9,6,31.7,0.2647,0,GREEDY
+TEST_073,regular,vegetarian,3064.7,Solver A (Backtracking CSP),True,True,0.1,4.3418,3.28,8.89,58.75,97.47,31.41,14.3,19,9,6,31.7,0.7729,192,TIME_LIMIT
+TEST_073,regular,vegetarian,3064.7,Solver B (OR-Tools CP-SAT),True,True,0.1,4.3418,3.28,8.89,58.75,97.47,31.41,14.3,19,9,6,31.7,2.4387,0,GREEDY_INCUMBENT
+TEST_074,regular,omnivore,1681.3,Random,True,True,0.1,4.0973,1.07,3.41,24.01,49.79,30.26,28.6,21,12,3,37.1,0.0042,0,RANDOM
+TEST_074,regular,omnivore,1681.3,Greedy,True,True,0.1,5.3564,1.8,4.67,15.84,53.05,18.31,100.0,18,13,6,26.9,0.2313,0,GREEDY
+TEST_074,regular,omnivore,1681.3,Solver A (Backtracking CSP),True,True,0.1,5.3564,1.8,4.67,15.84,53.05,18.31,100.0,18,13,6,26.9,0.7679,160,TIME_LIMIT
+TEST_074,regular,omnivore,1681.3,Solver B (OR-Tools CP-SAT),True,True,0.1,5.3564,1.8,4.67,15.84,53.05,18.31,100.0,18,13,6,26.9,2.4342,0,GREEDY_INCUMBENT
+TEST_075,regular,omnivore,1496.0,Random,True,True,0.1,3.8204,1.63,3.15,37.07,36.91,20.58,0.0,21,16,6,36.9,0.0055,0,RANDOM
+TEST_075,regular,omnivore,1496.0,Greedy,True,True,0.1,5.442,1.5,4.99,16.03,31.64,6.73,85.7,21,2,6,21.8,0.3127,0,GREEDY
+TEST_075,regular,omnivore,1496.0,Solver A (Backtracking CSP),True,True,0.1,5.442,1.5,4.99,16.03,31.64,6.73,85.7,21,2,6,21.8,0.8108,32,TIME_LIMIT
+TEST_075,regular,omnivore,1496.0,Solver B (OR-Tools CP-SAT),True,True,0.1,5.442,1.5,4.99,16.03,31.64,6.73,85.7,21,2,6,21.8,2.6001,0,GREEDY_INCUMBENT
+TEST_076,regular,omnivore,2282.1,Random,True,True,0.1,3.7433,0.9,1.97,63.0,43.42,33.64,0.0,21,14,6,37.5,0.0069,0,RANDOM
+TEST_076,regular,omnivore,2282.1,Greedy,True,True,0.1,4.9177,1.79,6.37,50.53,103.81,17.0,100.0,21,12,10,24.5,0.3694,0,GREEDY
+TEST_076,regular,omnivore,2282.1,Solver A (Backtracking CSP),True,True,0.1,4.9177,1.79,6.37,50.53,103.81,17.0,100.0,21,12,10,24.5,0.8527,32,TIME_LIMIT
+TEST_076,regular,omnivore,2282.1,Solver B (OR-Tools CP-SAT),True,True,0.1,4.9177,1.79,6.37,50.53,103.81,17.0,100.0,21,12,10,24.5,2.5899,0,GREEDY_INCUMBENT
+TEST_077,regular,halal,2360.7,Random,True,True,0.1,3.8518,1.65,3.65,49.36,48.5,40.81,28.6,20,11,7,36.7,0.0054,0,RANDOM
+TEST_077,regular,halal,2360.7,Greedy,True,True,0.1,5.097,0.85,3.11,26.54,89.59,25.86,100.0,21,6,7,21.2,0.291,0,GREEDY
+TEST_077,regular,halal,2360.7,Solver A (Backtracking CSP),True,True,0.1,5.097,0.85,3.11,26.54,89.59,25.86,100.0,21,6,7,21.2,0.8065,64,TIME_LIMIT
+TEST_077,regular,halal,2360.7,Solver B (OR-Tools CP-SAT),True,True,0.1,5.097,0.85,3.11,26.54,89.59,25.86,100.0,21,6,7,21.2,2.6349,0,GREEDY_INCUMBENT
+TEST_078,regular,halal,1722.3,Random,True,True,0.1,4.2284,2.27,7.51,29.89,47.8,23.52,14.3,21,14,4,40.6,0.0066,0,RANDOM
+TEST_078,regular,halal,1722.3,Greedy,True,True,0.1,5.9798,0.31,1.03,35.21,59.99,14.02,100.0,21,14,5,21.6,0.2647,0,GREEDY
+TEST_078,regular,halal,1722.3,Solver A (Backtracking CSP),True,True,0.1,5.9798,0.31,1.03,35.21,59.99,14.02,100.0,21,14,5,21.6,0.7698,96,TIME_LIMIT
+TEST_078,regular,halal,1722.3,Solver B (OR-Tools CP-SAT),True,True,0.1,5.9798,0.31,1.03,35.21,59.99,14.02,100.0,21,14,5,21.6,2.5789,0,GREEDY_INCUMBENT
+TEST_079,regular,omnivore,1875.8,Random,True,True,0.1,3.7664,0.7,1.29,48.48,30.01,36.16,0.0,21,14,5,36.6,0.0078,0,RANDOM
+TEST_079,regular,omnivore,1875.8,Greedy,True,True,0.1,4.7626,2.07,6.27,29.09,57.28,14.55,100.0,20,5,12,22.4,0.3239,0,GREEDY
+TEST_079,regular,omnivore,1875.8,Solver A (Backtracking CSP),True,True,0.1,4.7626,2.07,6.27,29.09,57.28,14.55,100.0,20,5,12,22.4,0.8349,32,TIME_LIMIT
+TEST_079,regular,omnivore,1875.8,Solver B (OR-Tools CP-SAT),True,True,0.1,4.7626,2.07,6.27,29.09,57.28,14.55,100.0,20,5,12,22.4,2.6476,0,GREEDY_INCUMBENT
+TEST_080,regular,halal,2463.6,Random,True,True,0.1,3.8286,2.91,4.13,60.82,27.86,28.67,0.0,21,14,7,40.0,0.0071,0,RANDOM
+TEST_080,regular,halal,2463.6,Greedy,True,True,0.1,5.8212,0.62,1.75,15.29,71.3,27.96,85.7,21,12,6,23.4,0.2807,0,GREEDY
+TEST_080,regular,halal,2463.6,Solver A (Backtracking CSP),True,True,0.1,5.8212,0.62,1.75,15.29,71.3,27.96,85.7,21,12,6,23.4,0.7611,96,TIME_LIMIT
+TEST_080,regular,halal,2463.6,Solver B (OR-Tools CP-SAT),True,True,0.1,5.8212,0.62,1.75,15.29,71.3,27.96,85.7,21,12,6,23.4,2.6041,0,GREEDY_INCUMBENT
+TEST_081,regular,omnivore,2668.5,Random,True,True,0.1,4.1488,2.9,6.59,47.94,46.41,30.45,0.0,21,14,5,35.2,0.0076,0,RANDOM
+TEST_081,regular,omnivore,2668.5,Greedy,True,True,0.1,5.7034,0.28,0.56,52.37,121.57,37.91,100.0,21,14,7,24.6,0.3587,0,GREEDY
+TEST_081,regular,omnivore,2668.5,Solver A (Backtracking CSP),True,True,0.1,5.7034,0.28,0.56,52.37,121.57,37.91,100.0,21,14,7,24.6,0.8684,32,TIME_LIMIT
+TEST_081,regular,omnivore,2668.5,Solver B (OR-Tools CP-SAT),True,True,0.1,5.7034,0.28,0.56,52.37,121.57,37.91,100.0,21,14,7,24.6,2.6818,0,GREEDY_INCUMBENT
+TEST_082,regular,omnivore,2273.4,Random,True,True,0.1,3.8056,0.81,3.46,38.63,105.24,48.41,42.9,20,15,5,42.5,0.0071,0,RANDOM
+TEST_082,regular,omnivore,2273.4,Greedy,True,True,0.1,5.7361,0.59,1.34,27.5,97.49,30.14,100.0,21,14,9,22.6,0.2965,0,GREEDY
+TEST_082,regular,omnivore,2273.4,Solver A (Backtracking CSP),True,True,0.1,5.7361,0.59,1.34,27.5,97.49,30.14,100.0,21,14,9,22.6,0.8107,64,TIME_LIMIT
+TEST_082,regular,omnivore,2273.4,Solver B (OR-Tools CP-SAT),True,True,0.1,5.7361,0.59,1.34,27.5,97.49,30.14,100.0,21,14,9,22.6,2.6368,0,GREEDY_INCUMBENT
+TEST_083,regular,halal,3505.7,Random,True,True,0.1,4.1221,3.12,6.34,45.56,134.01,51.97,57.1,21,14,8,35.3,0.046,0,RANDOM
+TEST_083,regular,halal,3505.7,Greedy,True,True,0.1,4.7195,3.77,7.55,77.06,206.59,58.85,100.0,20,11,7,29.6,0.2832,0,GREEDY
+TEST_083,regular,halal,3505.7,Solver A (Backtracking CSP),True,True,0.1,4.7195,3.77,7.55,77.06,206.59,58.85,100.0,20,11,7,29.6,0.8299,96,TIME_LIMIT
+TEST_083,regular,halal,3505.7,Solver B (OR-Tools CP-SAT),True,True,0.1,4.7195,3.77,7.55,77.06,206.59,58.85,100.0,20,11,7,29.6,2.6608,0,FEASIBLE
+TEST_084,regular,halal,2287.2,Random,True,True,0.1,4.3989,1.34,2.96,45.15,43.26,37.36,28.6,20,11,7,36.7,0.0097,0,RANDOM
+TEST_084,regular,halal,2287.2,Greedy,True,True,0.1,5.0477,0.15,0.47,41.55,132.29,38.33,100.0,21,17,8,22.2,0.3183,0,GREEDY
+TEST_084,regular,halal,2287.2,Solver A (Backtracking CSP),True,True,0.1,5.0477,0.15,0.47,41.55,132.29,38.33,100.0,21,17,8,22.2,0.8013,32,TIME_LIMIT
+TEST_084,regular,halal,2287.2,Solver B (OR-Tools CP-SAT),True,True,0.1,5.0477,0.15,0.47,41.55,132.29,38.33,100.0,21,17,8,22.2,2.3474,0,GREEDY_INCUMBENT
+TEST_085,regular,vegan,1705.5,Random,True,True,0.1,3.3845,3.9,9.46,57.78,51.91,15.69,0.0,20,14,7,32.6,0.0018,0,RANDOM
+TEST_085,regular,vegan,1705.5,Greedy,True,True,0.1,3.905,1.24,2.45,43.79,58.61,14.46,0.0,21,14,8,22.9,0.0494,0,GREEDY
+TEST_085,regular,vegan,1705.5,Solver A (Backtracking CSP),True,True,0.1,3.905,1.24,2.45,43.79,58.61,14.46,0.0,21,14,8,22.9,0.7613,1376,TIME_LIMIT
+TEST_085,regular,vegan,1705.5,Solver B (OR-Tools CP-SAT),True,True,0.1,3.905,1.24,2.45,43.79,58.61,14.46,0.0,21,14,8,22.9,2.4858,0,GREEDY_INCUMBENT
+TEST_086,regular,omnivore,2196.2,Random,True,True,0.1,4.3986,2.92,7.54,27.81,85.26,36.23,42.9,20,15,5,40.0,0.0136,0,RANDOM
+TEST_086,regular,omnivore,2196.2,Greedy,True,True,0.1,5.7229,0.39,0.82,50.14,116.96,26.63,100.0,21,14,6,22.7,0.4444,0,GREEDY
+TEST_086,regular,omnivore,2196.2,Solver A (Backtracking CSP),True,True,0.1,5.7229,0.39,0.82,50.14,116.96,26.63,100.0,21,14,6,22.7,1.116,32,TIME_LIMIT
+TEST_086,regular,omnivore,2196.2,Solver B (OR-Tools CP-SAT),True,True,0.1,5.7229,0.39,0.82,50.14,116.96,26.63,100.0,21,14,6,22.7,2.4672,0,GREEDY_INCUMBENT
+TEST_087,regular,halal,1575.8,Random,True,True,0.1,3.7569,1.0,2.15,30.08,46.33,17.46,14.3,20,15,7,36.0,0.0093,0,RANDOM
+TEST_087,regular,halal,1575.8,Greedy,True,True,0.1,4.9589,1.32,3.38,14.1,64.12,22.3,85.7,18,3,7,29.9,0.2914,0,GREEDY
+TEST_087,regular,halal,1575.8,Solver A (Backtracking CSP),True,True,0.1,4.9589,1.32,3.38,14.1,64.12,22.3,85.7,18,3,7,29.9,0.801,64,TIME_LIMIT
+TEST_087,regular,halal,1575.8,Solver B (OR-Tools CP-SAT),True,True,0.1,4.9589,1.32,3.38,14.1,64.12,22.3,85.7,18,3,7,29.9,2.3209,0,GREEDY_INCUMBENT
+TEST_088,regular,omnivore,2879.3,Random,True,True,0.1,3.5359,3.97,9.37,43.89,112.77,56.77,14.3,20,15,7,42.7,0.0112,0,RANDOM
+TEST_088,regular,omnivore,2879.3,Greedy,True,True,0.1,5.0238,2.59,6.35,28.26,133.27,40.71,85.7,20,6,6,31.2,0.359,0,GREEDY
+TEST_088,regular,omnivore,2879.3,Solver A (Backtracking CSP),True,True,0.1,5.0238,2.59,6.35,28.26,133.27,40.71,85.7,20,6,6,31.2,0.8497,32,TIME_LIMIT
+TEST_088,regular,omnivore,2879.3,Solver B (OR-Tools CP-SAT),True,True,0.1,5.0238,2.59,6.35,28.26,133.27,40.71,85.7,20,6,6,31.2,2.7365,0,GREEDY_INCUMBENT
+TEST_089,regular,halal,1676.0,Random,True,True,0.1,3.8401,2.71,8.53,38.04,39.99,15.68,28.6,21,14,7,38.2,0.0049,0,RANDOM
+TEST_089,regular,halal,1676.0,Greedy,True,True,0.1,5.4332,0.31,0.89,35.55,58.86,10.4,100.0,19,11,8,22.0,0.3065,0,GREEDY
+TEST_089,regular,halal,1676.0,Solver A (Backtracking CSP),True,True,0.1,5.4332,0.31,0.89,35.55,58.86,10.4,100.0,19,11,8,22.0,0.7883,96,TIME_LIMIT
+TEST_089,regular,halal,1676.0,Solver B (OR-Tools CP-SAT),True,True,0.1,5.4332,0.31,0.89,35.55,58.86,10.4,100.0,19,11,8,22.0,2.2654,0,GREEDY_INCUMBENT
+TEST_090,regular,halal,1245.0,Random,True,True,0.1,4.6121,3.06,5.3,17.92,26.12,15.44,28.6,20,12,7,36.7,0.0048,0,RANDOM
+TEST_090,regular,halal,1245.0,Greedy,True,True,0.1,5.4936,0.29,0.65,28.25,47.71,8.89,100.0,21,16,6,20.6,0.2182,0,GREEDY
+TEST_090,regular,halal,1245.0,Solver A (Backtracking CSP),True,True,0.1,5.4936,0.29,0.65,28.25,47.71,8.89,100.0,21,16,6,20.6,0.7763,128,TIME_LIMIT
+TEST_090,regular,halal,1245.0,Solver B (OR-Tools CP-SAT),True,True,0.1,5.4936,0.29,0.65,28.25,47.71,8.89,100.0,21,16,6,20.6,2.5449,0,GREEDY_INCUMBENT
+TEST_091,regular,omnivore,2354.2,Random,True,True,0.1,3.4818,2.36,6.82,32.67,105.09,51.86,0.0,20,16,7,41.7,0.0086,0,RANDOM
+TEST_091,regular,omnivore,2354.2,Greedy,True,True,0.1,5.3722,2.25,3.7,28.82,59.49,13.29,100.0,17,11,6,26.1,0.323,0,GREEDY
+TEST_091,regular,omnivore,2354.2,Solver A (Backtracking CSP),True,True,0.1,5.3722,2.25,3.7,28.82,59.49,13.29,100.0,17,11,6,26.1,0.7825,32,TIME_LIMIT
+TEST_091,regular,omnivore,2354.2,Solver B (OR-Tools CP-SAT),True,True,0.1,5.3722,2.25,3.7,28.82,59.49,13.29,100.0,17,11,6,26.1,2.6228,0,FEASIBLE
+TEST_092,regular,omnivore,2304.3,Random,True,True,0.1,4.4174,1.15,2.44,41.79,42.61,31.44,0.0,21,14,6,37.5,0.0071,0,RANDOM
+TEST_092,regular,omnivore,2304.3,Greedy,True,True,0.1,5.2009,0.19,0.38,47.12,125.39,31.71,100.0,21,16,8,20.8,0.3183,0,GREEDY
+TEST_092,regular,omnivore,2304.3,Solver A (Backtracking CSP),True,True,0.1,5.2009,0.19,0.38,47.12,125.39,31.71,100.0,21,16,8,20.8,0.8113,32,TIME_LIMIT
+TEST_092,regular,omnivore,2304.3,Solver B (OR-Tools CP-SAT),True,True,0.1,5.2009,0.19,0.38,47.12,125.39,31.71,100.0,21,16,8,20.8,2.6416,0,GREEDY_INCUMBENT
+TEST_093,regular,gluten_free,1982.9,Random,True,True,0.1,3.1922,2.15,9.88,39.31,113.37,62.01,14.3,20,11,6,40.1,0.0028,0,RANDOM
+TEST_093,regular,gluten_free,1982.9,Greedy,True,True,0.1,5.123,0.87,2.21,35.29,85.25,22.69,100.0,19,15,5,23.5,0.1585,0,GREEDY
+TEST_093,regular,gluten_free,1982.9,Solver A (Backtracking CSP),True,True,0.1,5.123,0.87,2.21,35.29,85.25,22.69,100.0,19,15,5,23.5,0.7663,352,TIME_LIMIT
+TEST_093,regular,gluten_free,1982.9,Solver B (OR-Tools CP-SAT),True,True,0.1,5.123,0.87,2.21,35.29,85.25,22.69,100.0,19,15,5,23.5,2.2962,0,GREEDY_INCUMBENT
+TEST_094,regular,halal,2081.4,Random,True,True,0.1,4.1115,1.39,3.96,44.28,28.19,28.2,0.0,20,12,7,36.7,0.005,0,RANDOM
+TEST_094,regular,halal,2081.4,Greedy,True,True,0.1,5.2905,0.45,2.05,20.54,55.04,18.85,100.0,20,9,10,23.6,0.2766,0,GREEDY
+TEST_094,regular,halal,2081.4,Solver A (Backtracking CSP),True,True,0.1,5.2905,0.45,2.05,20.54,55.04,18.85,100.0,20,9,10,23.6,0.8036,128,TIME_LIMIT
+TEST_094,regular,halal,2081.4,Solver B (OR-Tools CP-SAT),True,True,0.1,5.2905,0.45,2.05,20.54,55.04,18.85,100.0,20,9,10,23.6,2.2843,0,GREEDY_INCUMBENT
+TEST_095,regular,halal,2494.7,Random,True,True,0.1,3.8126,3.59,8.82,43.8,49.69,43.04,14.3,20,11,7,36.7,0.007,0,RANDOM
+TEST_095,regular,halal,2494.7,Greedy,True,True,0.1,5.4359,2.34,5.32,15.12,31.7,12.47,100.0,17,14,9,24.0,0.3908,0,GREEDY
+TEST_095,regular,halal,2494.7,Solver A (Backtracking CSP),True,True,0.1,5.4359,2.34,5.32,15.12,31.7,12.47,100.0,17,14,9,24.0,0.7908,32,TIME_LIMIT
+TEST_095,regular,halal,2494.7,Solver B (OR-Tools CP-SAT),True,True,0.1,5.4359,2.34,5.32,15.12,31.7,12.47,100.0,17,14,9,24.0,2.6033,0,GREEDY_INCUMBENT
+TEST_096,regular,halal,1763.0,Random,True,True,0.1,4.3541,1.85,3.45,21.91,40.94,21.62,42.9,20,12,7,36.7,0.0057,0,RANDOM
+TEST_096,regular,halal,1763.0,Greedy,True,True,0.1,5.418,1.85,3.5,13.81,76.78,29.07,100.0,18,10,7,24.9,0.3332,0,GREEDY
+TEST_096,regular,halal,1763.0,Solver A (Backtracking CSP),True,True,0.1,5.418,1.85,3.5,13.81,76.78,29.07,100.0,18,10,7,24.9,0.8545,32,TIME_LIMIT
+TEST_096,regular,halal,1763.0,Solver B (OR-Tools CP-SAT),True,True,0.1,5.418,1.85,3.5,13.81,76.78,29.07,100.0,18,10,7,24.9,2.4058,0,GREEDY_INCUMBENT
+TEST_097,regular,halal,2358.2,Random,True,True,0.1,4.4066,0.75,1.61,37.36,80.64,29.32,42.9,20,15,6,35.1,0.0099,0,RANDOM
+TEST_097,regular,halal,2358.2,Greedy,True,True,0.1,5.6012,0.95,2.03,14.46,90.15,33.29,100.0,20,14,8,21.4,0.3229,0,GREEDY
+TEST_097,regular,halal,2358.2,Solver A (Backtracking CSP),True,True,0.1,5.6012,0.95,2.03,14.46,90.15,33.29,100.0,20,14,8,21.4,0.7941,96,TIME_LIMIT
+TEST_097,regular,halal,2358.2,Solver B (OR-Tools CP-SAT),True,True,0.1,5.6012,0.95,2.03,14.46,90.15,33.29,100.0,20,14,8,21.4,2.5949,0,GREEDY_INCUMBENT
+TEST_098,regular,omnivore,2417.8,Random,True,True,0.1,3.9654,1.85,5.61,43.98,44.36,34.91,0.0,21,14,6,37.5,0.0073,0,RANDOM
+TEST_098,regular,omnivore,2417.8,Greedy,True,True,0.1,5.2299,0.39,1.2,57.33,129.59,28.47,100.0,21,15,7,22.7,0.3857,0,GREEDY
+TEST_098,regular,omnivore,2417.8,Solver A (Backtracking CSP),True,True,0.1,5.2299,0.39,1.2,57.33,129.59,28.47,100.0,21,15,7,22.7,0.906,32,TIME_LIMIT
+TEST_098,regular,omnivore,2417.8,Solver B (OR-Tools CP-SAT),True,True,0.1,5.2299,0.39,1.2,57.33,129.59,28.47,100.0,21,15,7,22.7,2.7165,0,GREEDY_INCUMBENT
+TEST_099,regular,halal,2121.9,Random,True,True,0.1,4.1065,2.19,5.79,45.59,36.34,30.15,14.3,20,12,7,36.7,0.0048,0,RANDOM
+TEST_099,regular,halal,2121.9,Greedy,True,True,0.1,5.2276,0.49,1.07,27.93,72.95,20.19,100.0,21,16,10,22.6,0.2934,0,GREEDY
+TEST_099,regular,halal,2121.9,Solver A (Backtracking CSP),True,True,0.1,5.2276,0.49,1.07,27.93,72.95,20.19,100.0,21,16,10,22.6,0.8121,96,TIME_LIMIT
+TEST_099,regular,halal,2121.9,Solver B (OR-Tools CP-SAT),True,True,0.1,5.2276,0.49,1.07,27.93,72.95,20.19,100.0,21,16,10,22.6,2.6211,0,GREEDY_INCUMBENT
+TEST_100,regular,vegan,2658.6,Random,True,True,0.1,2.4028,1.29,2.82,98.41,119.98,58.21,0.0,17,8,10,32.0,0.0036,0,RANDOM
+TEST_100,regular,vegan,2658.6,Greedy,True,True,0.1,3.9177,2.21,7.83,53.89,44.57,27.26,0.0,20,10,9,23.1,0.0383,0,GREEDY
+TEST_100,regular,vegan,2658.6,Solver A (Backtracking CSP),True,True,0.1,3.9177,2.21,7.83,53.89,44.57,27.26,0.0,20,10,9,23.1,0.7546,2048,TIME_LIMIT
+TEST_100,regular,vegan,2658.6,Solver B (OR-Tools CP-SAT),True,True,0.1,3.9177,2.21,7.83,53.89,44.57,27.26,0.0,20,10,9,23.1,2.2908,0,FEASIBLE
+TEST_101,regular,omnivore,3383.9,Random,True,True,0.1,4.0567,5.38,8.32,42.41,132.29,51.94,28.6,21,16,6,37.7,0.0186,0,RANDOM
+TEST_101,regular,omnivore,3383.9,Greedy,True,True,0.1,4.9611,1.33,4.3,51.57,176.99,51.7,100.0,20,4,6,44.7,0.2916,0,GREEDY
+TEST_101,regular,omnivore,3383.9,Solver A (Backtracking CSP),True,True,0.1,4.9611,1.33,4.3,51.57,176.99,51.7,100.0,20,4,6,44.7,0.818,64,TIME_LIMIT
+TEST_101,regular,omnivore,3383.9,Solver B (OR-Tools CP-SAT),True,True,0.1,4.9611,1.33,4.3,51.57,176.99,51.7,100.0,20,4,6,44.7,2.5695,0,GREEDY_INCUMBENT
+TEST_102,regular,halal,3291.2,Random,True,True,0.1,3.6357,2.85,6.1,63.38,97.67,49.89,14.3,19,15,6,40.0,0.0152,0,RANDOM
+TEST_102,regular,halal,3291.2,Greedy,True,True,0.1,4.9267,1.47,4.49,55.49,149.81,44.78,100.0,20,11,7,32.4,0.2059,0,GREEDY
+TEST_102,regular,halal,3291.2,Solver A (Backtracking CSP),True,True,0.1,4.9267,1.47,4.49,55.49,149.81,44.78,100.0,20,11,7,32.4,0.7695,160,TIME_LIMIT
+TEST_102,regular,halal,3291.2,Solver B (OR-Tools CP-SAT),True,True,0.1,4.9267,1.47,4.49,55.49,149.81,44.78,100.0,20,11,7,32.4,2.3694,0,GREEDY_INCUMBENT
+TEST_103,regular,vegetarian,1654.2,Random,True,True,0.1,3.6396,0.61,1.55,52.69,29.49,28.1,0.0,20,12,10,37.5,0.0048,0,RANDOM
+TEST_103,regular,vegetarian,1654.2,Greedy,True,True,0.1,5.0912,2.59,5.1,24.94,16.12,13.09,14.3,21,11,7,22.0,0.1477,0,GREEDY
+TEST_103,regular,vegetarian,1654.2,Solver A (Backtracking CSP),True,True,0.1,5.0912,2.59,5.1,24.94,16.12,13.09,14.3,21,11,7,22.0,0.7794,416,TIME_LIMIT
+TEST_103,regular,vegetarian,1654.2,Solver B (OR-Tools CP-SAT),True,True,0.1,5.0912,2.59,5.1,24.94,16.12,13.09,14.3,21,11,7,22.0,2.4261,0,GREEDY_INCUMBENT
+TEST_104,regular,omnivore,2484.7,Random,True,True,0.1,4.1916,2.77,9.0,34.61,112.67,48.16,57.1,20,12,6,30.9,0.0074,0,RANDOM
+TEST_104,regular,omnivore,2484.7,Greedy,True,True,0.1,5.3023,0.82,3.42,30.79,98.16,34.38,100.0,21,10,7,26.5,0.1864,0,GREEDY
+TEST_104,regular,omnivore,2484.7,Solver A (Backtracking CSP),True,True,0.1,5.3023,0.82,3.42,30.79,98.16,34.38,100.0,21,10,7,26.5,0.8062,288,TIME_LIMIT
+TEST_104,regular,omnivore,2484.7,Solver B (OR-Tools CP-SAT),True,True,0.1,5.3023,0.82,3.42,30.79,98.16,34.38,100.0,21,10,7,26.5,2.3713,0,GREEDY_INCUMBENT
+TEST_105,regular,gluten_free,2124.1,Random,True,True,0.1,4.3063,1.67,3.05,31.47,125.14,46.16,85.7,20,15,5,41.9,0.0058,0,RANDOM
+TEST_105,regular,gluten_free,2124.1,Greedy,True,True,0.1,5.0454,0.29,0.53,47.95,130.33,34.69,100.0,21,14,7,23.5,0.1361,0,GREEDY
+TEST_105,regular,gluten_free,2124.1,Solver A (Backtracking CSP),True,True,0.1,5.0454,0.29,0.53,47.95,130.33,34.69,100.0,21,14,7,23.5,0.7866,416,TIME_LIMIT
+TEST_105,regular,gluten_free,2124.1,Solver B (OR-Tools CP-SAT),True,True,0.1,5.0454,0.29,0.53,47.95,130.33,34.69,100.0,21,14,7,23.5,2.4368,0,GREEDY_INCUMBENT
+TEST_106,regular,vegetarian,2661.6,Random,True,True,0.1,3.102,2.47,7.5,97.62,47.56,36.21,0.0,20,14,11,42.6,0.0055,0,RANDOM
+TEST_106,regular,vegetarian,2661.6,Greedy,True,True,0.1,5.0665,2.06,8.06,51.61,62.58,40.04,0.0,20,14,7,25.5,0.1628,0,GREEDY
+TEST_106,regular,vegetarian,2661.6,Solver A (Backtracking CSP),True,True,0.1,5.0665,2.06,8.06,51.61,62.58,40.04,0.0,20,14,7,25.5,0.7576,416,TIME_LIMIT
+TEST_106,regular,vegetarian,2661.6,Solver B (OR-Tools CP-SAT),True,True,0.1,5.0665,2.06,8.06,51.61,62.58,40.04,0.0,20,14,7,25.5,2.4756,0,GREEDY_INCUMBENT
+TEST_107,regular,halal,2205.8,Random,True,True,0.1,4.1629,2.12,6.17,58.39,107.78,20.42,85.7,18,14,9,30.6,0.0224,0,RANDOM
+TEST_107,regular,halal,2205.8,Greedy,True,True,0.1,5.0757,1.34,3.39,30.31,75.39,17.99,100.0,21,13,4,28.8,0.4342,0,GREEDY
+TEST_107,regular,halal,2205.8,Solver A (Backtracking CSP),True,True,0.1,5.0757,1.34,3.39,30.31,75.39,17.99,100.0,21,13,4,28.8,0.7756,128,TIME_LIMIT
+TEST_107,regular,halal,2205.8,Solver B (OR-Tools CP-SAT),True,True,0.1,5.0757,1.34,3.39,30.31,75.39,17.99,100.0,21,13,4,28.8,2.4182,0,GREEDY_INCUMBENT
+TEST_108,regular,omnivore,1591.2,Random,True,True,0.1,4.0974,1.44,3.7,28.99,64.04,37.17,0.0,21,15,5,37.6,0.0051,0,RANDOM
+TEST_108,regular,omnivore,1591.2,Greedy,True,True,0.1,5.1639,0.48,1.18,31.48,84.11,20.52,100.0,21,17,6,22.3,0.2622,0,GREEDY
+TEST_108,regular,omnivore,1591.2,Solver A (Backtracking CSP),True,True,0.1,5.1639,0.48,1.18,31.48,84.11,20.52,100.0,21,17,6,22.3,0.8234,96,TIME_LIMIT
+TEST_108,regular,omnivore,1591.2,Solver B (OR-Tools CP-SAT),True,True,0.1,5.1639,0.48,1.18,31.48,84.11,20.52,100.0,21,17,6,22.3,2.5096,0,GREEDY_INCUMBENT
+TEST_109,regular,vegetarian,1612.5,Random,True,True,0.1,3.4361,1.2,2.22,42.05,24.71,19.67,0.0,20,11,11,34.5,0.0088,0,RANDOM
+TEST_109,regular,vegetarian,1612.5,Greedy,True,True,0.1,4.7652,2.61,7.47,14.14,25.98,14.86,14.3,20,8,7,29.6,0.3022,0,GREEDY
+TEST_109,regular,vegetarian,1612.5,Solver A (Backtracking CSP),True,True,0.1,4.7652,2.61,7.47,14.14,25.98,14.86,14.3,20,8,7,29.6,0.782,224,TIME_LIMIT
+TEST_109,regular,vegetarian,1612.5,Solver B (OR-Tools CP-SAT),True,True,0.1,4.7652,2.61,7.47,14.14,25.98,14.86,14.3,20,8,7,29.6,2.5307,0,GREEDY_INCUMBENT
+TEST_110,regular,halal,1836.3,Random,True,True,0.1,4.2432,1.09,3.64,48.64,46.55,22.92,14.3,21,13,6,37.2,0.0134,0,RANDOM
+TEST_110,regular,halal,1836.3,Greedy,True,True,0.1,5.4917,0.18,0.53,31.37,61.31,12.32,100.0,21,17,5,22.8,0.6346,0,GREEDY
+TEST_110,regular,halal,1836.3,Solver A (Backtracking CSP),True,True,0.1,5.4917,0.18,0.53,31.37,61.31,12.32,100.0,21,17,5,22.8,1.8736,32,TIME_LIMIT
+TEST_110,regular,halal,1836.3,Solver B (OR-Tools CP-SAT),True,True,0.1,5.4917,0.18,0.53,31.37,61.31,12.32,100.0,21,17,5,22.8,2.301,0,GREEDY_INCUMBENT
+TEST_111,regular,halal,2447.7,Random,True,True,0.1,3.7577,2.77,7.07,64.34,34.03,37.41,0.0,20,11,7,36.7,0.0228,0,RANDOM
+TEST_111,regular,halal,2447.7,Greedy,True,True,0.1,4.757,1.79,5.86,28.44,77.31,25.01,100.0,16,6,10,23.4,0.5719,0,GREEDY
+TEST_111,regular,halal,2447.7,Solver A (Backtracking CSP),True,True,0.1,4.757,1.79,5.86,28.44,77.31,25.01,100.0,16,6,10,23.4,0.8126,32,TIME_LIMIT
+TEST_111,regular,halal,2447.7,Solver B (OR-Tools CP-SAT),True,True,0.1,4.757,1.79,5.86,28.44,77.31,25.01,100.0,16,6,10,23.4,2.3234,0,GREEDY_INCUMBENT
+TEST_112,regular,gluten_free,1458.0,Random,True,True,0.1,3.586,1.25,4.29,21.56,66.13,38.36,28.6,20,11,6,40.1,0.0029,0,RANDOM
+TEST_112,regular,gluten_free,1458.0,Greedy,True,True,0.1,5.3039,0.95,1.97,23.97,53.54,13.94,100.0,20,14,7,21.0,0.1591,0,GREEDY
+TEST_112,regular,gluten_free,1458.0,Solver A (Backtracking CSP),True,True,0.1,5.3039,0.95,1.97,23.97,53.54,13.94,100.0,20,14,7,21.0,0.7565,224,TIME_LIMIT
+TEST_112,regular,gluten_free,1458.0,Solver B (OR-Tools CP-SAT),True,True,0.1,5.3039,0.95,1.97,23.97,53.54,13.94,100.0,20,14,7,21.0,2.4751,0,GREEDY_INCUMBENT
+TEST_113,regular,gluten_free,2168.0,Random,True,True,0.1,3.2846,2.53,8.14,38.21,127.59,57.97,28.6,19,13,4,41.5,0.0045,0,RANDOM
+TEST_113,regular,gluten_free,2168.0,Greedy,True,True,0.1,4.471,1.9,5.14,40.96,145.69,42.36,100.0,20,12,6,29.9,0.2253,0,GREEDY
+TEST_113,regular,gluten_free,2168.0,Solver A (Backtracking CSP),True,True,0.1,4.471,1.9,5.14,40.96,145.69,42.36,100.0,20,12,6,29.9,0.7732,256,TIME_LIMIT
+TEST_113,regular,gluten_free,2168.0,Solver B (OR-Tools CP-SAT),True,True,0.1,4.471,1.9,5.14,40.96,145.69,42.36,100.0,20,12,6,29.9,2.4841,0,GREEDY_INCUMBENT
+TEST_114,regular,omnivore,2342.5,Random,True,True,0.1,3.9071,2.24,8.8,33.2,82.06,33.56,14.3,20,12,6,35.9,0.0049,0,RANDOM
+TEST_114,regular,omnivore,2342.5,Greedy,True,True,0.1,5.1541,2.59,5.93,23.79,75.82,23.32,100.0,20,8,5,31.9,0.2076,0,GREEDY
+TEST_114,regular,omnivore,2342.5,Solver A (Backtracking CSP),True,True,0.1,5.1541,2.59,5.93,23.79,75.82,23.32,100.0,20,8,5,31.9,0.7668,160,TIME_LIMIT
+TEST_114,regular,omnivore,2342.5,Solver B (OR-Tools CP-SAT),True,True,0.1,5.1541,2.59,5.93,23.79,75.82,23.32,100.0,20,8,5,31.9,2.4836,0,FEASIBLE
+TEST_115,regular,halal,1886.6,Random,True,True,0.1,4.4355,0.89,1.84,34.02,79.4,36.55,42.9,21,14,2,41.4,0.0075,0,RANDOM
+TEST_115,regular,halal,1886.6,Greedy,True,True,0.1,5.2377,0.36,1.2,30.16,78.93,21.66,100.0,21,14,9,20.9,0.226,0,GREEDY
+TEST_115,regular,halal,1886.6,Solver A (Backtracking CSP),True,True,0.1,5.2377,0.36,1.2,30.16,78.93,21.66,100.0,21,14,9,20.9,0.804,160,TIME_LIMIT
+TEST_115,regular,halal,1886.6,Solver B (OR-Tools CP-SAT),True,True,0.1,5.2377,0.36,1.2,30.16,78.93,21.66,100.0,21,14,9,20.9,2.511,0,GREEDY_INCUMBENT
+TEST_116,regular,omnivore,2081.2,Random,True,True,0.1,3.9777,0.99,2.43,38.39,85.09,35.25,57.1,21,19,6,35.3,0.0101,0,RANDOM
+TEST_116,regular,omnivore,2081.2,Greedy,True,True,0.1,5.1111,1.98,7.38,29.59,53.44,13.71,100.0,20,14,8,22.4,0.3603,0,GREEDY
+TEST_116,regular,omnivore,2081.2,Solver A (Backtracking CSP),True,True,0.1,5.1111,1.98,7.38,29.59,53.44,13.71,100.0,20,14,8,22.4,0.86,32,TIME_LIMIT
+TEST_116,regular,omnivore,2081.2,Solver B (OR-Tools CP-SAT),True,True,0.1,5.1111,1.98,7.38,29.59,53.44,13.71,100.0,20,14,8,22.4,2.6904,0,GREEDY_INCUMBENT
+TEST_117,regular,halal,1787.1,Random,True,True,0.1,4.3838,1.25,3.51,18.29,78.23,30.14,71.4,20,15,6,31.3,0.0054,0,RANDOM
+TEST_117,regular,halal,1787.1,Greedy,True,True,0.1,4.8297,1.65,2.58,22.56,97.87,32.79,100.0,20,13,7,28.0,0.2818,0,GREEDY
+TEST_117,regular,halal,1787.1,Solver A (Backtracking CSP),True,True,0.1,4.8297,1.65,2.58,22.56,97.87,32.79,100.0,20,13,7,28.0,0.7931,96,TIME_LIMIT
+TEST_117,regular,halal,1787.1,Solver B (OR-Tools CP-SAT),True,True,0.1,4.8297,1.65,2.58,22.56,97.87,32.79,100.0,20,13,7,28.0,2.2228,0,GREEDY_INCUMBENT
+TEST_118,regular,vegetarian,1509.9,Random,True,True,0.1,3.5834,1.87,4.33,25.66,32.15,19.32,0.0,21,13,10,38.7,0.0028,0,RANDOM
+TEST_118,regular,vegetarian,1509.9,Greedy,True,True,0.1,4.9334,0.81,1.52,7.08,38.31,15.54,28.6,18,11,6,25.0,0.1428,0,GREEDY
+TEST_118,regular,vegetarian,1509.9,Solver A (Backtracking CSP),True,True,0.1,4.9334,0.81,1.52,7.08,38.31,15.54,28.6,18,11,6,25.0,0.765,448,TIME_LIMIT
+TEST_118,regular,vegetarian,1509.9,Solver B (OR-Tools CP-SAT),True,True,0.1,4.9334,0.81,1.52,7.08,38.31,15.54,28.6,18,11,6,25.0,2.4528,0,GREEDY_INCUMBENT
+TEST_119,regular,vegetarian,2345.8,Random,True,True,0.1,3.3723,0.83,3.27,58.12,45.25,36.24,0.0,19,14,11,40.7,0.0045,0,RANDOM
+TEST_119,regular,vegetarian,2345.8,Greedy,True,True,0.1,4.9781,1.86,6.04,22.43,57.43,31.41,28.6,21,9,7,28.3,0.189,0,GREEDY
+TEST_119,regular,vegetarian,2345.8,Solver A (Backtracking CSP),True,True,0.1,4.9781,1.86,6.04,22.43,57.43,31.41,28.6,21,9,7,28.3,0.7677,320,TIME_LIMIT
+TEST_119,regular,vegetarian,2345.8,Solver B (OR-Tools CP-SAT),True,True,0.1,4.9781,1.86,6.04,22.43,57.43,31.41,28.6,21,9,7,28.3,2.4848,0,FEASIBLE
+STRESS_000,stress,vegan,2648.7,Random,True,True,0.1,2.8757,2.24,9.62,73.01,104.84,42.41,0.0,17,12,9,37.4,0.0061,0,RANDOM
+STRESS_000,stress,vegan,2648.7,Greedy,True,True,0.1,4.0215,2.76,4.63,35.97,97.57,21.64,0.0,18,10,9,26.4,0.0425,0,GREEDY
+STRESS_000,stress,vegan,2648.7,Solver A (Backtracking CSP),True,True,0.1,4.0215,2.76,4.63,35.97,97.57,21.64,0.0,18,10,9,26.4,0.7526,1952,TIME_LIMIT
+STRESS_000,stress,vegan,2648.7,Solver B (OR-Tools CP-SAT),True,True,0.1,4.1891,2.36,4.63,42.51,87.84,18.61,0.0,21,12,7,28.3,2.2866,0,FEASIBLE
+STRESS_001,stress,vegan,2029.4,Random,True,True,0.1,2.925,2.04,6.84,70.96,73.44,14.84,0.0,19,10,11,33.1,0.0026,0,RANDOM
+STRESS_001,stress,vegan,2029.4,Greedy,True,True,0.1,3.9399,3.03,7.27,51.78,66.91,13.11,0.0,19,10,8,30.5,0.034,0,GREEDY
+STRESS_001,stress,vegan,2029.4,Solver A (Backtracking CSP),True,True,0.1,3.9399,3.03,7.27,51.78,66.91,13.11,0.0,19,10,8,30.5,0.7541,2144,TIME_LIMIT
+STRESS_001,stress,vegan,2029.4,Solver B (OR-Tools CP-SAT),True,True,0.1,3.884,2.82,7.27,56.06,63.96,10.88,0.0,19,10,7,33.6,2.2698,0,FEASIBLE
+STRESS_002,stress,vegan,3069.0,Random,True,True,0.1,2.9817,4.03,9.96,102.34,115.8,42.33,0.0,18,10,8,37.4,0.004,0,RANDOM
+STRESS_002,stress,vegan,3069.0,Greedy,True,True,0.1,3.4422,2.41,7.93,81.32,106.24,33.74,0.0,19,9,9,31.0,0.0258,0,GREEDY
+STRESS_002,stress,vegan,3069.0,Solver A (Backtracking CSP),True,True,0.1,3.4422,2.41,7.93,81.32,106.24,33.74,0.0,19,9,9,31.0,0.7557,2368,TIME_LIMIT
+STRESS_002,stress,vegan,3069.0,Solver B (OR-Tools CP-SAT),True,True,0.1,3.4422,2.41,7.93,81.32,106.24,33.74,0.0,19,9,9,31.0,2.2645,0,FEASIBLE
+STRESS_003,stress,vegetarian,2472.2,Random,True,True,0.1,3.1834,0.98,1.99,69.72,86.41,35.59,0.0,19,11,7,36.0,0.0049,0,RANDOM
+STRESS_003,stress,vegetarian,2472.2,Greedy,True,True,0.1,4.0311,2.71,7.81,39.36,71.39,17.04,0.0,19,14,9,26.4,0.0491,0,GREEDY
+STRESS_003,stress,vegetarian,2472.2,Solver A (Backtracking CSP),True,True,0.1,4.0311,2.71,7.81,39.36,71.39,17.04,0.0,19,14,9,26.4,0.7578,1696,TIME_LIMIT
+STRESS_003,stress,vegetarian,2472.2,Solver B (OR-Tools CP-SAT),True,True,0.1,4.0311,2.71,7.81,39.36,71.39,17.04,0.0,19,14,9,26.4,2.3423,0,FEASIBLE
+STRESS_004,stress,vegetarian,2015.8,Random,True,True,0.1,3.7414,2.57,8.38,43.06,37.76,13.48,0.0,18,14,6,37.8,0.0033,0,RANDOM
+STRESS_004,stress,vegetarian,2015.8,Greedy,True,True,0.1,4.8412,0.85,2.23,15.66,22.25,11.66,28.6,21,13,6,25.2,0.0801,0,GREEDY
+STRESS_004,stress,vegetarian,2015.8,Solver A (Backtracking CSP),True,True,0.1,4.8412,0.85,2.23,15.66,22.25,11.66,28.6,21,13,6,25.2,0.7646,1024,TIME_LIMIT
+STRESS_004,stress,vegetarian,2015.8,Solver B (OR-Tools CP-SAT),True,True,0.1,4.8412,0.85,2.23,15.66,22.25,11.66,28.6,21,13,6,25.2,2.2862,0,GREEDY_INCUMBENT
+STRESS_005,stress,gluten_free,2204.1,Random,True,True,0.1,3.4297,1.99,5.34,34.69,133.64,46.0,57.1,17,11,9,40.8,0.0031,0,RANDOM
+STRESS_005,stress,gluten_free,2204.1,Greedy,True,True,0.1,4.5467,0.98,2.18,49.46,110.48,28.13,100.0,19,14,8,24.1,0.0756,0,GREEDY
+STRESS_005,stress,gluten_free,2204.1,Solver A (Backtracking CSP),True,True,0.1,4.5467,0.98,2.18,49.46,110.48,28.13,100.0,19,14,8,24.1,0.7634,992,TIME_LIMIT
+STRESS_005,stress,gluten_free,2204.1,Solver B (OR-Tools CP-SAT),True,True,0.1,4.5467,0.98,2.18,49.46,110.48,28.13,100.0,19,14,8,24.1,2.3179,0,FEASIBLE
+STRESS_006,stress,gluten_free,1667.0,Random,True,True,0.1,3.977,1.41,4.32,20.34,47.96,27.19,28.6,19,14,7,36.8,0.0062,0,RANDOM
+STRESS_006,stress,gluten_free,1667.0,Greedy,True,True,0.1,4.5079,0.35,1.16,23.36,72.7,20.75,100.0,20,15,9,23.6,0.1746,0,GREEDY
+STRESS_006,stress,gluten_free,1667.0,Solver A (Backtracking CSP),True,True,0.1,4.5079,0.35,1.16,23.36,72.7,20.75,100.0,20,15,9,23.6,0.7968,64,TIME_LIMIT
+STRESS_006,stress,gluten_free,1667.0,Solver B (OR-Tools CP-SAT),True,True,0.1,4.5079,0.35,1.16,23.36,72.7,20.75,100.0,20,15,9,23.6,2.6608,0,GREEDY_INCUMBENT
+STRESS_007,stress,halal,1612.6,Random,True,True,0.1,4.0262,0.75,1.36,31.44,70.76,21.74,14.3,21,14,5,34.0,0.0036,0,RANDOM
+STRESS_007,stress,halal,1612.6,Greedy,True,True,0.1,4.9078,0.34,0.73,35.39,66.82,12.21,100.0,21,16,6,22.0,0.1178,0,GREEDY
+STRESS_007,stress,halal,1612.6,Solver A (Backtracking CSP),True,True,0.1,4.9078,0.34,0.73,35.39,66.82,12.21,100.0,21,16,6,22.0,0.7665,544,TIME_LIMIT
+STRESS_007,stress,halal,1612.6,Solver B (OR-Tools CP-SAT),True,True,0.1,4.9078,0.34,0.73,35.39,66.82,12.21,100.0,21,16,6,22.0,2.4043,0,GREEDY_INCUMBENT
+STRESS_008,stress,halal,2506.6,Random,True,True,0.1,3.4364,2.58,8.13,31.59,104.63,52.55,28.6,20,9,6,38.3,0.0047,0,RANDOM
+STRESS_008,stress,halal,2506.6,Greedy,True,True,0.1,4.3471,0.46,0.94,55.27,140.32,37.63,100.0,20,12,10,26.4,0.0898,0,GREEDY
+STRESS_008,stress,halal,2506.6,Solver A (Backtracking CSP),True,True,0.1,4.3471,0.46,0.94,55.27,140.32,37.63,100.0,20,12,10,26.4,0.7574,768,TIME_LIMIT
+STRESS_008,stress,halal,2506.6,Solver B (OR-Tools CP-SAT),True,True,0.1,4.3915,0.63,1.2,54.34,139.56,37.71,100.0,21,12,9,27.3,2.3342,0,FEASIBLE
+STRESS_009,stress,vegan,1805.1,Random,True,True,0.1,3.1559,1.63,3.47,64.01,77.42,13.61,0.0,16,10,7,40.6,0.0014,0,RANDOM
+STRESS_009,stress,vegan,1805.1,Greedy,True,True,0.1,3.2925,2.17,3.63,54.45,78.41,27.09,0.0,16,11,9,29.4,0.0196,0,GREEDY
+STRESS_009,stress,vegan,1805.1,Solver A (Backtracking CSP),True,True,0.1,3.3537,6.16,10.0,40.99,104.36,14.56,0.0,14,8,9,28.6,0.7555,3520,TIME_LIMIT
+STRESS_009,stress,vegan,1805.1,Solver B (OR-Tools CP-SAT),True,True,0.1,3.2925,2.17,3.63,54.45,78.41,27.09,0.0,16,11,9,29.4,2.2296,0,FEASIBLE
+STRESS_010,stress,vegetarian,2228.9,Random,True,True,0.1,2.8766,4.27,9.96,80.7,86.65,55.54,0.0,21,13,7,39.6,0.004,0,RANDOM
+STRESS_010,stress,vegetarian,2228.9,Greedy,True,True,0.1,3.3461,2.83,5.74,74.94,63.54,63.11,0.0,16,7,8,35.9,0.0685,0,GREEDY
+STRESS_010,stress,vegetarian,2228.9,Solver A (Backtracking CSP),True,True,0.1,3.7372,6.08,9.92,31.55,34.01,26.16,0.0,12,9,11,37.7,0.7645,704,TIME_LIMIT
+STRESS_010,stress,vegetarian,2228.9,Solver B (OR-Tools CP-SAT),True,True,0.1,3.3461,2.83,5.74,74.94,63.54,63.11,0.0,16,7,8,35.9,2.5908,0,GREEDY_INCUMBENT
+STRESS_011,stress,halal,2169.0,Random,True,True,0.1,3.7977,1.95,8.28,43.41,105.27,34.74,57.1,21,14,8,38.0,0.0144,0,RANDOM
+STRESS_011,stress,halal,2169.0,Greedy,True,True,0.1,4.2659,2.4,4.69,36.76,99.27,22.81,100.0,13,2,12,27.4,0.3713,0,GREEDY
+STRESS_011,stress,halal,2169.0,Solver A (Backtracking CSP),True,True,0.1,4.2659,2.4,4.69,36.76,99.27,22.81,100.0,13,2,12,27.4,0.7949,128,TIME_LIMIT
+STRESS_011,stress,halal,2169.0,Solver B (OR-Tools CP-SAT),True,True,0.1,4.2659,2.4,4.69,36.76,99.27,22.81,100.0,13,2,12,27.4,2.5627,0,GREEDY_INCUMBENT

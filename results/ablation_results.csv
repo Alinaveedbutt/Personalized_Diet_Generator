@@ -1,0 +1,5 @@
+variant,n_profiles,hard_sat_pct,strict_10_pct,mean_nodes,mean_runtime_sec,mean_score
+"DFS (No MRV, No FC)",30,100.0,100.0,7308.8,0.758,4.644
+DFS + MRV only,30,100.0,100.0,1140.3,0.77,4.641
+DFS + FC only,30,100.0,100.0,6503.5,0.758,4.644
+Solver A (MRV + FC),30,100.0,100.0,536.5,0.804,4.642

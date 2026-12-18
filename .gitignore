@@ -1,0 +1,17 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local documents, reports, and submission archives (kept local only)
+*.docx
+*.pdf
+*.zip
+DEMO_SCRIPT_3_5_MIN.md
+DEMO_VOICEOVER_SCRIPT.txt
+
+# Local report/packaging/scratch scripts
+scripts/generate_final_report.py
+scripts/package_submission.py
+scripts/test_yt_lookup.py

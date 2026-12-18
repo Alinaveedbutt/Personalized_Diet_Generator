@@ -1,0 +1,12 @@
+{
+  "name": "CalorieStrict",
+  "weights": {
+    "w1_protein": 2.0,
+    "w2_macro": 1.8,
+    "w3_variety": 1.8,
+    "w4_preference": 1.0,
+    "w5_cal_dev": 3.5,
+    "w6_prep_time": 0.6,
+    "w7_repetition": 1.2
+  }
+}
